@@ -14,7 +14,7 @@ function resolveSqlitePath(): string {
 function hasDomainSchema(database: Database.Database): boolean {
   const row = database
     .prepare(
-      `SELECT COUNT(*) AS n FROM sqlite_master WHERE type='table' AND name='families'`,
+      `SELECT COUNT(*) AS n FROM sqlite_master WHERE type='table' AND name='geometry_assets'`,
     )
     .get() as { n: number }
   return row.n > 0

@@ -32,6 +32,7 @@ function nodeToMesh(node: SceneNodeV1): THREE.Mesh {
   mesh.userData.elementId = node.id
   mesh.userData.propertyRef = node.propertyRef
   mesh.userData.categoryId = node.categoryId
+  mesh.userData.geometryKind = node.geometry.kind
   return mesh
 }
 
@@ -40,6 +41,32 @@ function geometryFromNode(node: SceneNodeV1): THREE.BufferGeometry {
     const [x, y, z] = node.geometry.size
     return new THREE.BoxGeometry(x, y, z)
   }
-  // glTF kind reserved — MVP falls back to a unit placeholder box
+
+  if (node.geometry.kind === 'mesh') {
+    const geometry = new THREE.BufferGeometry()
+    geometry.setAttribute(
+      'position',
+      new THREE.Float32BufferAttribute(node.geometry.positions, 3),
+    )
+    if (node.geometry.normals?.length) {
+      geometry.setAttribute(
+        'normal',
+        new THREE.Float32BufferAttribute(node.geometry.normals, 3),
+      )
+    }
+    if (node.geometry.uvs?.length) {
+      geometry.setAttribute(
+        'uv',
+        new THREE.Float32BufferAttribute(node.geometry.uvs, 2),
+      )
+    }
+    geometry.setIndex(node.geometry.indices)
+    if (!node.geometry.normals?.length) {
+      geometry.computeVertexNormals()
+    }
+    return geometry
+  }
+
+  // glTF reserved — MVP placeholder
   return new THREE.BoxGeometry(1, 1, 1)
 }

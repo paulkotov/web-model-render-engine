@@ -1,13 +1,18 @@
-import type { SceneDocumentV1, ScenePropertyBag } from '../../src/data/scene'
+import type {
+  SceneDocumentV1,
+  SceneGeometry,
+  ScenePropertyBag,
+} from '../../src/data/scene'
 import { CATEGORY_COLORS } from '../db/seed'
 import {
   getProject,
   listElementSceneRows,
   listMaterialsForProject,
   listParametersForProject,
+  type ElementSceneRow,
 } from '../db/queries'
 
-/** Transform SQLite authored rows into the scene JSON the viewer draws. */
+/** Transform SQLite domain rows into scene JSON. No Three.js here. */
 export function buildSceneDocument(projectId: string): SceneDocumentV1 | null {
   const project = getProject(projectId)
   if (!project) return null
@@ -73,10 +78,7 @@ export function buildSceneDocument(projectId: string): SceneDocumentV1 | null {
           number,
         ],
       },
-      geometry: {
-        kind: 'box' as const,
-        size: [row.size_x, row.size_y, row.size_z] as [number, number, number],
-      },
+      geometry: mapDomainGeometry(row),
       material: {
         color: CATEGORY_COLORS[row.category_id] ?? '#9aa3a7',
         roughness: 0.72,
@@ -98,5 +100,28 @@ export function buildSceneDocument(projectId: string): SceneDocumentV1 | null {
     upAxis: 'y',
     nodes,
     properties,
+  }
+}
+
+function mapDomainGeometry(row: ElementSceneRow): SceneGeometry {
+  if (row.geom_kind === 'mesh' && row.positions_json && row.indices_json) {
+    return {
+      kind: 'mesh',
+      positions: JSON.parse(row.positions_json) as number[],
+      indices: JSON.parse(row.indices_json) as number[],
+      normals: row.normals_json
+        ? (JSON.parse(row.normals_json) as number[])
+        : undefined,
+      uvs: row.uvs_json ? (JSON.parse(row.uvs_json) as number[]) : undefined,
+    }
+  }
+
+  if (row.geom_kind === 'gltf' && row.external_ref) {
+    return { kind: 'gltf', uri: row.external_ref }
+  }
+
+  return {
+    kind: 'box',
+    size: [row.size_x ?? 1, row.size_y ?? 1, row.size_z ?? 1],
   }
 }

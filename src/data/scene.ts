@@ -22,6 +22,13 @@ export type ScenePropertyBag = {
 
 export type SceneGeometry =
   | { kind: 'box'; size: Vec3 }
+  | {
+      kind: 'mesh'
+      positions: number[]
+      indices: number[]
+      normals?: number[]
+      uvs?: number[]
+    }
   | { kind: 'gltf'; uri: string }
 
 export type SceneNodeV1 = {

@@ -1,4 +1,6 @@
-/** Seed rows shaped like a Revit export focused on families + parameters. */
+import { boxMeshBuffers, sqlJson } from './geometrySeed'
+
+/** Seed rows for a fuller Revit-oriented domain model (representative subset). */
 
 export const SEED_PROJECT_ID = 'proj-demo-tower'
 export const SQLITE_RELATIVE_PATH = 'data/kotov-engine.sqlite'
@@ -8,6 +10,38 @@ export const CATEGORY_COLORS: Record<string, string> = {
   OST_Walls: '#c4b8a8',
   OST_Columns: '#5c6b73',
   OST_Doors: '#2f6f6a',
+}
+
+function geometryAssetSql(args: {
+  id: string
+  kind: 'box' | 'mesh'
+  source: string
+  sizeX: number
+  sizeY: number
+  sizeZ: number
+  asMesh?: boolean
+}): string {
+  const mesh = boxMeshBuffers(args.sizeX, args.sizeY, sizeZSafe(args))
+  const [minX, minY, minZ] = mesh.bboxMin
+  const [maxX, maxY, maxZ] = mesh.bboxMax
+  const kind = args.asMesh ? 'mesh' : args.kind
+  const positions = kind === 'mesh' ? `'${sqlJson(mesh.positions)}'` : 'NULL'
+  const normals = kind === 'mesh' ? `'${sqlJson(mesh.normals)}'` : 'NULL'
+  const indices = kind === 'mesh' ? `'${sqlJson(mesh.indices)}'` : 'NULL'
+  const vertexCount = kind === 'mesh' ? String(mesh.vertexCount) : 'NULL'
+  const triangleCount = kind === 'mesh' ? String(mesh.triangleCount) : 'NULL'
+
+  return `(
+    '${args.id}', '${SEED_PROJECT_ID}', '${kind}', '${args.source}', 'medium', 'meters', 'y',
+    ${minX}, ${minY}, ${minZ}, ${maxX}, ${maxY}, ${maxZ},
+    ${args.sizeX}, ${args.sizeY}, ${args.sizeZ},
+    ${positions}, ${normals}, ${indices}, NULL, NULL,
+    ${vertexCount}, ${triangleCount}
+  )`
+}
+
+function sizeZSafe(args: { sizeZ: number }): number {
+  return args.sizeZ
 }
 
 export const seedSql = `
@@ -81,16 +115,6 @@ CREATE TABLE IF NOT EXISTS element_parameters (
   is_read_only INTEGER NOT NULL DEFAULT 1
 );
 
-CREATE TABLE IF NOT EXISTS meshes (
-  id TEXT PRIMARY KEY,
-  element_id TEXT NOT NULL UNIQUE REFERENCES elements(id),
-  size_x REAL NOT NULL,
-  size_y REAL NOT NULL,
-  size_z REAL NOT NULL,
-  payload_kind TEXT NOT NULL DEFAULT 'box',
-  payload_ref TEXT
-);
-
 CREATE TABLE IF NOT EXISTS materials (
   id TEXT PRIMARY KEY,
   project_id TEXT NOT NULL REFERENCES projects(id),
@@ -106,10 +130,42 @@ CREATE TABLE IF NOT EXISTS element_materials (
   PRIMARY KEY (element_id, material_id, role)
 );
 
+CREATE TABLE IF NOT EXISTS geometry_assets (
+  id TEXT PRIMARY KEY,
+  project_id TEXT NOT NULL REFERENCES projects(id),
+  kind TEXT NOT NULL CHECK (kind IN ('box', 'mesh', 'gltf')),
+  source TEXT NOT NULL DEFAULT 'seed',
+  lod TEXT NOT NULL DEFAULT 'medium',
+  unit TEXT NOT NULL DEFAULT 'meters',
+  up_axis TEXT NOT NULL DEFAULT 'y',
+  bbox_min_x REAL NOT NULL DEFAULT 0,
+  bbox_min_y REAL NOT NULL DEFAULT 0,
+  bbox_min_z REAL NOT NULL DEFAULT 0,
+  bbox_max_x REAL NOT NULL DEFAULT 0,
+  bbox_max_y REAL NOT NULL DEFAULT 0,
+  bbox_max_z REAL NOT NULL DEFAULT 0,
+  size_x REAL,
+  size_y REAL,
+  size_z REAL,
+  positions_json TEXT,
+  normals_json TEXT,
+  indices_json TEXT,
+  uvs_json TEXT,
+  external_ref TEXT,
+  vertex_count INTEGER,
+  triangle_count INTEGER
+);
+
+CREATE TABLE IF NOT EXISTS element_geometry (
+  element_id TEXT PRIMARY KEY REFERENCES elements(id),
+  geometry_asset_id TEXT NOT NULL REFERENCES geometry_assets(id)
+);
+
+DELETE FROM element_geometry;
+DELETE FROM geometry_assets;
 DELETE FROM element_materials;
 DELETE FROM materials;
 DELETE FROM element_parameters;
-DELETE FROM meshes;
 DELETE FROM elements;
 DELETE FROM family_types;
 DELETE FROM families;
@@ -173,17 +229,32 @@ INSERT INTO elements VALUES
    'OST_Doors', 'lvl-0', 'fam-door', 'ft-door-0915', 'Door 1',
    0, 1.067, 5.85, 0, 0, 0, 1, 1, 1);
 
-INSERT INTO meshes VALUES
-  ('mesh-floor-0', 'el-floor-0', 12, 0.3, 12, 'box', NULL),
-  ('mesh-wall-n', 'el-wall-n', 12, 3.2, 0.2, 'box', NULL),
-  ('mesh-wall-s', 'el-wall-s', 12, 3.2, 0.2, 'box', NULL),
-  ('mesh-wall-e', 'el-wall-e', 12, 3.2, 0.2, 'box', NULL),
-  ('mesh-wall-w', 'el-wall-w', 12, 3.2, 0.2, 'box', NULL),
-  ('mesh-col-a', 'el-col-a', 0.4, 3.2, 0.4, 'box', NULL),
-  ('mesh-col-b', 'el-col-b', 0.4, 3.2, 0.4, 'box', NULL),
-  ('mesh-door-1', 'el-door-1', 0.915, 2.134, 0.08, 'box', NULL);
+INSERT INTO geometry_assets (
+  id, project_id, kind, source, lod, unit, up_axis,
+  bbox_min_x, bbox_min_y, bbox_min_z, bbox_max_x, bbox_max_y, bbox_max_z,
+  size_x, size_y, size_z,
+  positions_json, normals_json, indices_json, uvs_json, external_ref,
+  vertex_count, triangle_count
+) VALUES
+  ${geometryAssetSql({ id: 'ga-floor-0', kind: 'box', source: 'revit_bbox', sizeX: 12, sizeY: 0.3, sizeZ: 12 })},
+  ${geometryAssetSql({ id: 'ga-wall-n', kind: 'box', source: 'revit_bbox', sizeX: 12, sizeY: 3.2, sizeZ: 0.2 })},
+  ${geometryAssetSql({ id: 'ga-wall-s', kind: 'box', source: 'revit_bbox', sizeX: 12, sizeY: 3.2, sizeZ: 0.2 })},
+  ${geometryAssetSql({ id: 'ga-wall-e', kind: 'box', source: 'revit_bbox', sizeX: 12, sizeY: 3.2, sizeZ: 0.2 })},
+  ${geometryAssetSql({ id: 'ga-wall-w', kind: 'box', source: 'revit_bbox', sizeX: 12, sizeY: 3.2, sizeZ: 0.2 })},
+  ${geometryAssetSql({ id: 'ga-col-a', kind: 'box', source: 'revit_bbox', sizeX: 0.4, sizeY: 3.2, sizeZ: 0.4 })},
+  ${geometryAssetSql({ id: 'ga-col-b', kind: 'box', source: 'revit_bbox', sizeX: 0.4, sizeY: 3.2, sizeZ: 0.4 })},
+  ${geometryAssetSql({ id: 'ga-door-1', kind: 'mesh', source: 'revit_tessellation', sizeX: 0.915, sizeY: 2.134, sizeZ: 0.08, asMesh: true })};
 
--- Type parameters (shared across instances of the same family type)
+INSERT INTO element_geometry (element_id, geometry_asset_id) VALUES
+  ('el-floor-0', 'ga-floor-0'),
+  ('el-wall-n', 'ga-wall-n'),
+  ('el-wall-s', 'ga-wall-s'),
+  ('el-wall-e', 'ga-wall-e'),
+  ('el-wall-w', 'ga-wall-w'),
+  ('el-col-a', 'ga-col-a'),
+  ('el-col-b', 'ga-col-b'),
+  ('el-door-1', 'ga-door-1');
+
 INSERT INTO element_parameters VALUES
   ('p-floor-t1', 'el-floor-0', 'Default Thickness', 'type', '300', 300, 'mm', 'double', 1),
   ('p-floor-t2', 'el-floor-0', 'Function', 'type', 'Interior', NULL, NULL, 'string', 1),
@@ -202,7 +273,6 @@ INSERT INTO element_parameters VALUES
   ('p-door-t1', 'el-door-1', 'Width', 'type', '915', 915, 'mm', 'double', 1),
   ('p-door-t2', 'el-door-1', 'Height', 'type', '2134', 2134, 'mm', 'double', 1),
   ('p-door-t3', 'el-door-1', 'Fire Rating', 'type', 'EI 30', NULL, NULL, 'string', 1),
-  -- Instance parameters
   ('p-floor-i1', 'el-floor-0', 'Area', 'instance', '144', 144, 'm²', 'double', 1),
   ('p-floor-i2', 'el-floor-0', 'Perimeter', 'instance', '48', 48, 'm', 'double', 1),
   ('p-wall-i1', 'el-wall-n', 'Unconnected Height', 'instance', '3200', 3200, 'mm', 'double', 1),

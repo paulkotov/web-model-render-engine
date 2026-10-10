@@ -29,6 +29,32 @@
       "geometry": { "kind": "box", "size": [12, 3.2, 0.2] },
       "material": { "color": "#c4b8a8", "roughness": 0.72, "metalness": 0.08 },
       "propertyRef": "el-wall-n"
+    },
+    {
+      "id": "el-door-1",
+      "name": "Door 1",
+      "categoryId": "OST_Doors",
+      "categoryName": "Doors",
+      "categoryNameRu": "Двери",
+      "levelId": "lvl-0",
+      "levelName": "Level 0 / Уровень 0",
+      "familyId": "fam-door",
+      "familyName": "Single-Flush",
+      "familyTypeId": "ft-door-0915",
+      "familyTypeName": "0915 × 2134 mm",
+      "transform": {
+        "position": [0, 1.067, 5.85],
+        "rotationEulerDeg": [0, 0, 0],
+        "scale": [1, 1, 1]
+      },
+      "geometry": {
+        "kind": "mesh",
+        "positions": [0, 0, 0, 1, 0, 0, 1, 1, 0],
+        "indices": [0, 1, 2],
+        "normals": [0, 0, 1, 0, 0, 1, 0, 0, 1]
+      },
+      "material": { "color": "#2f6f6a", "roughness": 0.72, "metalness": 0.08 },
+      "propertyRef": "el-door-1"
     }
   ],
   "properties": {

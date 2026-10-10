@@ -30,9 +30,15 @@ export type ElementSceneRow = {
   scale_x: number
   scale_y: number
   scale_z: number
-  size_x: number
-  size_y: number
-  size_z: number
+  geom_kind: 'box' | 'mesh' | 'gltf'
+  size_x: number | null
+  size_y: number | null
+  size_z: number | null
+  positions_json: string | null
+  normals_json: string | null
+  indices_json: string | null
+  uvs_json: string | null
+  external_ref: string | null
 }
 
 export type ParameterRow = {
@@ -77,13 +83,17 @@ export function listElementSceneRows(projectId: string): ElementSceneRow[] {
         e.pos_x, e.pos_y, e.pos_z,
         e.rot_x, e.rot_y, e.rot_z,
         e.scale_x, e.scale_y, e.scale_z,
-        m.size_x, m.size_y, m.size_z
+        g.kind AS geom_kind,
+        g.size_x, g.size_y, g.size_z,
+        g.positions_json, g.normals_json, g.indices_json, g.uvs_json,
+        g.external_ref
       FROM elements e
       JOIN categories c ON c.id = e.category_id
       JOIN families f ON f.id = e.family_id
       JOIN family_types ft ON ft.id = e.family_type_id
       LEFT JOIN levels l ON l.id = e.level_id
-      JOIN meshes m ON m.element_id = e.id
+      JOIN element_geometry eg ON eg.element_id = e.id
+      JOIN geometry_assets g ON g.id = eg.geometry_asset_id
       WHERE e.project_id = ?
       ORDER BY e.category_id, e.name
       `,

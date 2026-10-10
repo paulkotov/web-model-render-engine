@@ -5,10 +5,12 @@ View-only Three.js building viewer for Paul Kotov.
 **Architectural invariant:** Three.js never talks to the database.
 
 ```text
-SQLite (Revit domain model) → scene JSON → Three.js meshes
+SQLite domain model → scene JSON → Three.js meshes
 ```
 
-- **SQLite** stores families, types, instance/type parameters, materials, and domain geometry refs.
+**MVP domain DB recommendation: SQLite** (not Mongo). Relational BIM refs (families/types/instances, shared materials/geometry) + one local file beat a document store for this view-only pipeline. Revisit Mongo only if raw nested MCP dumps must be stored as-is; grow to Postgres with the same schema when hosting needs it. Details in the project architecture plan.
+
+- **SQLite** stores the fuller Revit-oriented domain: families/types/instances, parameters, materials, levels/categories, geometry assets.
 - A server transform builds a versioned **scene JSON** document.
 - The engine loads **only** that JSON to draw the scene.
 
