@@ -8,7 +8,8 @@
     "build": "tsc -b && vite build",
     "lint": "oxlint",
     "preview": "vite preview",
-    "export-scene": "tsx scripts/export-scene.ts"
+    "export-scene": "tsx scripts/export-scene.ts",
+    "ingest-fixture": "tsx scripts/ingest-fixture.ts"
   },
   "dependencies": {
     "better-sqlite3": "^13.0.3",

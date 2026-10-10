@@ -45,7 +45,9 @@ On first boot the app creates `data/kotov-engine.sqlite` from the seed.
 
 - `docs/schema.sql` — SQLite domain DDL
 - `docs/scene.schema.example.json` — scene JSON shape
-- Architecture plan (project store): `docs/architecture-plan.md`
+- Architecture plan + MCP mapping (project store): `docs/architecture-plan.md`, `docs/revit-mcp-mapping.md`
+- `server/ingest/` — adapter stubs: proposed `revit-mcp-server` JSON → SQLite upsert (no Three.js)
+- `fixtures/revit-extract/` — sample extract bundle; `npm run ingest-fixture`
 
 ## Module layout
 
