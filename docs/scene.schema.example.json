@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "project": {
+    "id": "proj-demo-tower",
+    "name": "Demo Tower / Демо-башня",
+    "sourceRevit": "DemoTower.rvt",
+    "exportedAt": "2026-10-10T12:00:00Z"
+  },
+  "units": "meters",
+  "upAxis": "y",
+  "nodes": [
+    {
+      "id": "el-wall-n",
+      "name": "Wall North",
+      "categoryId": "OST_Walls",
+      "categoryName": "Walls",
+      "categoryNameRu": "Стены",
+      "levelId": "lvl-0",
+      "levelName": "Level 0 / Уровень 0",
+      "familyId": "fam-wall",
+      "familyName": "Basic Wall",
+      "familyTypeId": "ft-wall-200",
+      "familyTypeName": "Generic - 200mm",
+      "transform": {
+        "position": [0, 1.75, -5.9],
+        "rotationEulerDeg": [0, 0, 0],
+        "scale": [1, 1, 1]
+      },
+      "geometry": { "kind": "box", "size": [12, 3.2, 0.2] },
+      "material": { "color": "#c4b8a8", "roughness": 0.72, "metalness": 0.08 },
+      "propertyRef": "el-wall-n"
+    }
+  ],
+  "properties": {
+    "el-wall-n": {
+      "elementId": "el-wall-n",
+      "familyName": "Basic Wall",
+      "familyTypeName": "Generic - 200mm",
+      "revitUniqueId": "uid-wall-n",
+      "parameters": [
+        {
+          "name": "Width",
+          "scope": "type",
+          "valueText": "200",
+          "valueNumber": 200,
+          "unit": "mm",
+          "storageType": "double"
+        },
+        {
+          "name": "Unconnected Height",
+          "scope": "instance",
+          "valueText": "3200",
+          "valueNumber": 3200,
+          "unit": "mm",
+          "storageType": "double"
+        }
+      ],
+      "materials": [{ "id": "mat-gypsum", "name": "Gypsum Wall Board", "role": "finish" }]
+    }
+  }
+}

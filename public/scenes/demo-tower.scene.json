@@ -1,0 +1,719 @@
+{
+  "version": 1,
+  "project": {
+    "id": "proj-demo-tower",
+    "name": "Demo Tower / Демо-башня",
+    "sourceRevit": "DemoTower.rvt",
+    "exportedAt": "2026-10-10T12:00:00Z"
+  },
+  "units": "meters",
+  "upAxis": "y",
+  "nodes": [
+    {
+      "id": "el-col-a",
+      "name": "C1",
+      "categoryId": "OST_Columns",
+      "categoryName": "Columns",
+      "categoryNameRu": "Колонны",
+      "levelId": "lvl-0",
+      "levelName": "Level 0 / Уровень 0",
+      "familyId": "fam-col",
+      "familyName": "Rectangular Column",
+      "familyTypeId": "ft-col-400",
+      "familyTypeName": "400×400",
+      "transform": {
+        "position": [
+          -3,
+          1.75,
+          -3
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "geometry": {
+        "kind": "box",
+        "size": [
+          0.4,
+          3.2,
+          0.4
+        ]
+      },
+      "material": {
+        "color": "#5c6b73",
+        "roughness": 0.72,
+        "metalness": 0.08
+      },
+      "propertyRef": "el-col-a"
+    },
+    {
+      "id": "el-col-b",
+      "name": "C2",
+      "categoryId": "OST_Columns",
+      "categoryName": "Columns",
+      "categoryNameRu": "Колонны",
+      "levelId": "lvl-0",
+      "levelName": "Level 0 / Уровень 0",
+      "familyId": "fam-col",
+      "familyName": "Rectangular Column",
+      "familyTypeId": "ft-col-400",
+      "familyTypeName": "400×400",
+      "transform": {
+        "position": [
+          3,
+          1.75,
+          3
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "geometry": {
+        "kind": "box",
+        "size": [
+          0.4,
+          3.2,
+          0.4
+        ]
+      },
+      "material": {
+        "color": "#5c6b73",
+        "roughness": 0.72,
+        "metalness": 0.08
+      },
+      "propertyRef": "el-col-b"
+    },
+    {
+      "id": "el-door-1",
+      "name": "Door 1",
+      "categoryId": "OST_Doors",
+      "categoryName": "Doors",
+      "categoryNameRu": "Двери",
+      "levelId": "lvl-0",
+      "levelName": "Level 0 / Уровень 0",
+      "familyId": "fam-door",
+      "familyName": "Single-Flush",
+      "familyTypeId": "ft-door-0915",
+      "familyTypeName": "0915 × 2134 mm",
+      "transform": {
+        "position": [
+          0,
+          1.067,
+          5.85
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "geometry": {
+        "kind": "box",
+        "size": [
+          0.915,
+          2.134,
+          0.08
+        ]
+      },
+      "material": {
+        "color": "#2f6f6a",
+        "roughness": 0.72,
+        "metalness": 0.08
+      },
+      "propertyRef": "el-door-1"
+    },
+    {
+      "id": "el-floor-0",
+      "name": "Floor 0",
+      "categoryId": "OST_Floors",
+      "categoryName": "Floors",
+      "categoryNameRu": "Перекрытия",
+      "levelId": "lvl-0",
+      "levelName": "Level 0 / Уровень 0",
+      "familyId": "fam-floor",
+      "familyName": "Floor",
+      "familyTypeId": "ft-floor-300",
+      "familyTypeName": "Generic 300mm",
+      "transform": {
+        "position": [
+          0,
+          0.15,
+          0
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "geometry": {
+        "kind": "box",
+        "size": [
+          12,
+          0.3,
+          12
+        ]
+      },
+      "material": {
+        "color": "#8a8478",
+        "roughness": 0.72,
+        "metalness": 0.08
+      },
+      "propertyRef": "el-floor-0"
+    },
+    {
+      "id": "el-wall-e",
+      "name": "Wall East",
+      "categoryId": "OST_Walls",
+      "categoryName": "Walls",
+      "categoryNameRu": "Стены",
+      "levelId": "lvl-0",
+      "levelName": "Level 0 / Уровень 0",
+      "familyId": "fam-wall",
+      "familyName": "Basic Wall",
+      "familyTypeId": "ft-wall-200",
+      "familyTypeName": "Generic - 200mm",
+      "transform": {
+        "position": [
+          5.9,
+          1.75,
+          0
+        ],
+        "rotationEulerDeg": [
+          0,
+          90,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "geometry": {
+        "kind": "box",
+        "size": [
+          12,
+          3.2,
+          0.2
+        ]
+      },
+      "material": {
+        "color": "#c4b8a8",
+        "roughness": 0.72,
+        "metalness": 0.08
+      },
+      "propertyRef": "el-wall-e"
+    },
+    {
+      "id": "el-wall-n",
+      "name": "Wall North",
+      "categoryId": "OST_Walls",
+      "categoryName": "Walls",
+      "categoryNameRu": "Стены",
+      "levelId": "lvl-0",
+      "levelName": "Level 0 / Уровень 0",
+      "familyId": "fam-wall",
+      "familyName": "Basic Wall",
+      "familyTypeId": "ft-wall-200",
+      "familyTypeName": "Generic - 200mm",
+      "transform": {
+        "position": [
+          0,
+          1.75,
+          -5.9
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "geometry": {
+        "kind": "box",
+        "size": [
+          12,
+          3.2,
+          0.2
+        ]
+      },
+      "material": {
+        "color": "#c4b8a8",
+        "roughness": 0.72,
+        "metalness": 0.08
+      },
+      "propertyRef": "el-wall-n"
+    },
+    {
+      "id": "el-wall-s",
+      "name": "Wall South",
+      "categoryId": "OST_Walls",
+      "categoryName": "Walls",
+      "categoryNameRu": "Стены",
+      "levelId": "lvl-0",
+      "levelName": "Level 0 / Уровень 0",
+      "familyId": "fam-wall",
+      "familyName": "Basic Wall",
+      "familyTypeId": "ft-wall-200",
+      "familyTypeName": "Generic - 200mm",
+      "transform": {
+        "position": [
+          0,
+          1.75,
+          5.9
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "geometry": {
+        "kind": "box",
+        "size": [
+          12,
+          3.2,
+          0.2
+        ]
+      },
+      "material": {
+        "color": "#c4b8a8",
+        "roughness": 0.72,
+        "metalness": 0.08
+      },
+      "propertyRef": "el-wall-s"
+    },
+    {
+      "id": "el-wall-w",
+      "name": "Wall West",
+      "categoryId": "OST_Walls",
+      "categoryName": "Walls",
+      "categoryNameRu": "Стены",
+      "levelId": "lvl-0",
+      "levelName": "Level 0 / Уровень 0",
+      "familyId": "fam-wall",
+      "familyName": "Basic Wall",
+      "familyTypeId": "ft-wall-200",
+      "familyTypeName": "Generic - 200mm",
+      "transform": {
+        "position": [
+          -5.9,
+          1.75,
+          0
+        ],
+        "rotationEulerDeg": [
+          0,
+          90,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "geometry": {
+        "kind": "box",
+        "size": [
+          12,
+          3.2,
+          0.2
+        ]
+      },
+      "material": {
+        "color": "#c4b8a8",
+        "roughness": 0.72,
+        "metalness": 0.08
+      },
+      "propertyRef": "el-wall-w"
+    }
+  ],
+  "properties": {
+    "el-col-a": {
+      "elementId": "el-col-a",
+      "familyName": "Rectangular Column",
+      "familyTypeName": "400×400",
+      "revitUniqueId": "uid-col-a",
+      "parameters": [
+        {
+          "name": "Mark",
+          "scope": "instance",
+          "valueText": "C1",
+          "valueNumber": null,
+          "unit": null,
+          "storageType": "string"
+        },
+        {
+          "name": "b",
+          "scope": "type",
+          "valueText": "400",
+          "valueNumber": 400,
+          "unit": "mm",
+          "storageType": "double"
+        },
+        {
+          "name": "h",
+          "scope": "type",
+          "valueText": "400",
+          "valueNumber": 400,
+          "unit": "mm",
+          "storageType": "double"
+        }
+      ],
+      "materials": [
+        {
+          "id": "mat-conc",
+          "name": "Concrete C30/37",
+          "role": "structure"
+        }
+      ]
+    },
+    "el-col-b": {
+      "elementId": "el-col-b",
+      "familyName": "Rectangular Column",
+      "familyTypeName": "400×400",
+      "revitUniqueId": "uid-col-b",
+      "parameters": [
+        {
+          "name": "Mark",
+          "scope": "instance",
+          "valueText": "C2",
+          "valueNumber": null,
+          "unit": null,
+          "storageType": "string"
+        },
+        {
+          "name": "b",
+          "scope": "type",
+          "valueText": "400",
+          "valueNumber": 400,
+          "unit": "mm",
+          "storageType": "double"
+        },
+        {
+          "name": "h",
+          "scope": "type",
+          "valueText": "400",
+          "valueNumber": 400,
+          "unit": "mm",
+          "storageType": "double"
+        }
+      ],
+      "materials": [
+        {
+          "id": "mat-conc",
+          "name": "Concrete C30/37",
+          "role": "structure"
+        }
+      ]
+    },
+    "el-door-1": {
+      "elementId": "el-door-1",
+      "familyName": "Single-Flush",
+      "familyTypeName": "0915 × 2134 mm",
+      "revitUniqueId": "uid-door-1",
+      "parameters": [
+        {
+          "name": "Head Height",
+          "scope": "instance",
+          "valueText": "2134",
+          "valueNumber": 2134,
+          "unit": "mm",
+          "storageType": "double"
+        },
+        {
+          "name": "Mark",
+          "scope": "instance",
+          "valueText": "D-01",
+          "valueNumber": null,
+          "unit": null,
+          "storageType": "string"
+        },
+        {
+          "name": "Fire Rating",
+          "scope": "type",
+          "valueText": "EI 30",
+          "valueNumber": null,
+          "unit": null,
+          "storageType": "string"
+        },
+        {
+          "name": "Height",
+          "scope": "type",
+          "valueText": "2134",
+          "valueNumber": 2134,
+          "unit": "mm",
+          "storageType": "double"
+        },
+        {
+          "name": "Width",
+          "scope": "type",
+          "valueText": "915",
+          "valueNumber": 915,
+          "unit": "mm",
+          "storageType": "double"
+        }
+      ],
+      "materials": [
+        {
+          "id": "mat-wood",
+          "name": "Oak",
+          "role": "finish"
+        }
+      ]
+    },
+    "el-floor-0": {
+      "elementId": "el-floor-0",
+      "familyName": "Floor",
+      "familyTypeName": "Generic 300mm",
+      "revitUniqueId": "uid-floor-0",
+      "parameters": [
+        {
+          "name": "Area",
+          "scope": "instance",
+          "valueText": "144",
+          "valueNumber": 144,
+          "unit": "m²",
+          "storageType": "double"
+        },
+        {
+          "name": "Perimeter",
+          "scope": "instance",
+          "valueText": "48",
+          "valueNumber": 48,
+          "unit": "m",
+          "storageType": "double"
+        },
+        {
+          "name": "Default Thickness",
+          "scope": "type",
+          "valueText": "300",
+          "valueNumber": 300,
+          "unit": "mm",
+          "storageType": "double"
+        },
+        {
+          "name": "Function",
+          "scope": "type",
+          "valueText": "Interior",
+          "valueNumber": null,
+          "unit": null,
+          "storageType": "string"
+        }
+      ],
+      "materials": [
+        {
+          "id": "mat-conc",
+          "name": "Concrete C30/37",
+          "role": "structure"
+        }
+      ]
+    },
+    "el-wall-e": {
+      "elementId": "el-wall-e",
+      "familyName": "Basic Wall",
+      "familyTypeName": "Generic - 200mm",
+      "revitUniqueId": "uid-wall-e",
+      "parameters": [
+        {
+          "name": "Unconnected Height",
+          "scope": "instance",
+          "valueText": "3200",
+          "valueNumber": 3200,
+          "unit": "mm",
+          "storageType": "double"
+        },
+        {
+          "name": "Fire Rating",
+          "scope": "type",
+          "valueText": "REI 60",
+          "valueNumber": null,
+          "unit": null,
+          "storageType": "string"
+        },
+        {
+          "name": "Width",
+          "scope": "type",
+          "valueText": "200",
+          "valueNumber": 200,
+          "unit": "mm",
+          "storageType": "double"
+        }
+      ],
+      "materials": [
+        {
+          "id": "mat-gypsum",
+          "name": "Gypsum Wall Board",
+          "role": "finish"
+        }
+      ]
+    },
+    "el-wall-n": {
+      "elementId": "el-wall-n",
+      "familyName": "Basic Wall",
+      "familyTypeName": "Generic - 200mm",
+      "revitUniqueId": "uid-wall-n",
+      "parameters": [
+        {
+          "name": "Length",
+          "scope": "instance",
+          "valueText": "12000",
+          "valueNumber": 12000,
+          "unit": "mm",
+          "storageType": "double"
+        },
+        {
+          "name": "Unconnected Height",
+          "scope": "instance",
+          "valueText": "3200",
+          "valueNumber": 3200,
+          "unit": "mm",
+          "storageType": "double"
+        },
+        {
+          "name": "Fire Rating",
+          "scope": "type",
+          "valueText": "REI 60",
+          "valueNumber": null,
+          "unit": null,
+          "storageType": "string"
+        },
+        {
+          "name": "Width",
+          "scope": "type",
+          "valueText": "200",
+          "valueNumber": 200,
+          "unit": "mm",
+          "storageType": "double"
+        }
+      ],
+      "materials": [
+        {
+          "id": "mat-gypsum",
+          "name": "Gypsum Wall Board",
+          "role": "finish"
+        }
+      ]
+    },
+    "el-wall-s": {
+      "elementId": "el-wall-s",
+      "familyName": "Basic Wall",
+      "familyTypeName": "Generic - 200mm",
+      "revitUniqueId": "uid-wall-s",
+      "parameters": [
+        {
+          "name": "Length",
+          "scope": "instance",
+          "valueText": "12000",
+          "valueNumber": 12000,
+          "unit": "mm",
+          "storageType": "double"
+        },
+        {
+          "name": "Unconnected Height",
+          "scope": "instance",
+          "valueText": "3200",
+          "valueNumber": 3200,
+          "unit": "mm",
+          "storageType": "double"
+        },
+        {
+          "name": "Fire Rating",
+          "scope": "type",
+          "valueText": "REI 60",
+          "valueNumber": null,
+          "unit": null,
+          "storageType": "string"
+        },
+        {
+          "name": "Width",
+          "scope": "type",
+          "valueText": "200",
+          "valueNumber": 200,
+          "unit": "mm",
+          "storageType": "double"
+        }
+      ],
+      "materials": [
+        {
+          "id": "mat-gypsum",
+          "name": "Gypsum Wall Board",
+          "role": "finish"
+        }
+      ]
+    },
+    "el-wall-w": {
+      "elementId": "el-wall-w",
+      "familyName": "Basic Wall",
+      "familyTypeName": "Generic - 200mm",
+      "revitUniqueId": "uid-wall-w",
+      "parameters": [
+        {
+          "name": "Unconnected Height",
+          "scope": "instance",
+          "valueText": "3200",
+          "valueNumber": 3200,
+          "unit": "mm",
+          "storageType": "double"
+        },
+        {
+          "name": "Fire Rating",
+          "scope": "type",
+          "valueText": "REI 60",
+          "valueNumber": null,
+          "unit": null,
+          "storageType": "string"
+        },
+        {
+          "name": "Width",
+          "scope": "type",
+          "valueText": "200",
+          "valueNumber": 200,
+          "unit": "mm",
+          "storageType": "double"
+        }
+      ],
+      "materials": [
+        {
+          "id": "mat-gypsum",
+          "name": "Gypsum Wall Board",
+          "role": "finish"
+        }
+      ]
+    }
+  }
+}
