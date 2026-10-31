@@ -1,12 +1,14 @@
 # Three.js Engine
 
-View-only Three.js renderer for building models. It draws a **scene document** produced outside this repo. In practice that means Revit data that was extracted, stored in SQL and exported. The engine never talks to Revit or the database.
+View-only Three.js renderer for building models.
+
+Data extraction and conversion are handled by a **separate backend service**. That service extracts the Revit model, stores it in SQL and serves **scene documents v2**. This repo is only the engine: it fetches a scene document, validates it and renders it. It contains no extraction, no format conversion and no database access.
 
 ```text
-Revit ──extract──▶ SQL (external) ──export──▶ scene document v2 ──▶ this engine (Three.js)
+data service (separate):  Revit ──▶ SQL ──▶ scene document v2 ──HTTP──▶  engine (this repo): validate ──▶ Three.js
 ```
 
-The data contract, with geometry, materials, element transforms, validation rules and a Revit extraction guide, is in [`docs/scene-contract.md`](docs/scene-contract.md).
+The contract between the two, covering geometry, materials, element transforms, validation rules and serving requirements, is in [`docs/scene-contract.md`](docs/scene-contract.md).
 
 ## Run
 
@@ -21,13 +23,15 @@ Open [http://127.0.0.1:4731](http://127.0.0.1:4731).
 
 The scene document is resolved in this order:
 
-1. `?scene=<url>`, e.g. `/?scene=/scenes/sample-block.scene.json` or any CORS-enabled URL
-2. `VITE_SCENE_URL` (build-time env)
-3. `public/scenes/demo-tower.scene.json`
+1. `?scene=<url>`, typically a data-service endpoint (CORS-enabled when on another origin)
+2. `VITE_SCENE_URL` (build-time env; set it to the data service in deployments)
+3. `public/scenes/demo-tower.scene.json` (bundled fixture)
 
-The top bar also switches between the bundled samples and opens a local `.json` file. A local file has no base URL, so its binary buffers must be `data:` URIs.
+The top bar also switches between the bundled fixtures and opens a local `.json` file. A local file has no base URL, so its binary buffers must be `data:` URIs.
 
-| Sample                                    | What it shows                                                                              |
+The bundled fixtures are hand-made stand-ins for data-service output, used for development and tests:
+
+| Fixture                                   | What it shows                                                                              |
 | ----------------------------------------- | ------------------------------------------------------------------------------------------ |
 | `public/scenes/demo-tower.scene.json`     | meters, Y-up, inline arrays, inline properties                                             |
 | `public/scenes/sample-block.scene.json`   | feet, Z-up (Revit native), `.bin` buffer, instancing, multi-part elements, lazy properties |
@@ -38,19 +42,18 @@ The top bar also switches between the bundled samples and opens a local `.json` 
 | ------------------------------------------ | ---------------------------------------------------- |
 | `npm run dev`                              | Vite dev server on port **4731**                     |
 | `npm run build`                            | Typecheck + production build                         |
-| `npm test`                                 | Vitest: validation, v1 adapter, units, scene builder |
+| `npm test`                                 | Vitest: validation, buffers, units, scene builder    |
 | `npm run lint`                             | Oxlint                                               |
-| `npm run generate-sample`                  | Regenerate `public/scenes/sample-block.*`            |
-| `npm run convert-v1 -- <in.json> [out]`    | Convert a legacy v1 scene document to v2             |
+| `npm run generate-sample`                  | Regenerate the `public/scenes/sample-block.*` fixture |
 
 ## Module layout
 
 ```text
-src/data/     contract types (sceneV2, legacy sceneV1), validation + buffer decoding, v1 adapter, loaders
+src/data/     contract types (sceneV2), validation + buffer decoding, loaders (URL / local file)
 src/engine/   Three.js only: units/axis root transform, instanced scene builder, picking + overlay
               highlight, bbox-fitted environment, render-on-demand loop
 src/ui/       React: scene source, loader hook, canvas host, properties panel (Suspense + use())
-scripts/      sample generator, v1 → v2 converter
+scripts/      fixture generator (dev/test data only)
 ```
 
 ## Engine notes

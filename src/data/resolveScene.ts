@@ -162,6 +162,11 @@ export async function resolveScene(
 
 function assertDocument(input: unknown): Json {
   if (!isObject(input)) throw new SceneValidationError('Scene document must be a JSON object')
+  if (input.version === 1 && Array.isArray(input.nodes)) {
+    throw new SceneValidationError(
+      'Scene v1 documents are not supported; export the scene as v2 from the data service',
+    )
+  }
   if (input.format !== SCENE_FORMAT) {
     throw new SceneValidationError(
       `Unsupported format ${JSON.stringify(input.format)}; expected "${SCENE_FORMAT}"`,

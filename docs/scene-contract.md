@@ -1,17 +1,30 @@
 # Scene data contract (v2)
 
-The engine only **renders**. It reads one **scene document** from a URL or a local file. Whatever produces that document (a Revit extractor, an SQL service, an export job) lives outside this repo. This page defines what the document must contain, with a focus on **geometry**.
+This document is the interface between two separate systems:
+
+- **Data service** (a separate backend, not in this repo): extracts the Revit model, stores it in SQL and converts it into scene documents. It owns every extraction, unit and format conversion.
+- **Engine** (this repo): fetches a scene document, validates it and renders it with Three.js. It never converts data formats, and it never talks to Revit or the database.
 
 ```text
-Revit ──extract──▶ SQL (external) ──export──▶ scene document (this contract) ──▶ engine (Three.js)
+┌──────────── data service (separate) ────────────┐        ┌──────── engine (this repo) ────────┐
+Revit ──extract──▶ SQL ──convert──▶ scene document v2 ──HTTP──▶ validate ──▶ Three.js render
+└─────────────────────────────────────────────────┘        └────────────────────────────────────┘
 ```
+
+This page defines what a scene document must contain, with a focus on **geometry**.
 
 - Types: [`src/data/sceneV2.ts`](../src/data/sceneV2.ts)
 - Validation: [`src/data/resolveScene.ts`](../src/data/resolveScene.ts)
 - Minimal example: [`scene.example.json`](./scene.example.json)
-- Full examples: `public/scenes/demo-tower.scene.json` (meters, Y-up, inline arrays) and `public/scenes/sample-block.scene.json` (feet, Z-up, binary buffer, instancing, lazy properties)
+- Fixtures: `public/scenes/demo-tower.scene.json` (meters, Y-up, inline arrays) and `public/scenes/sample-block.scene.json` (feet, Z-up, binary buffer, instancing, lazy properties). They are hand-made stand-ins for data-service output, used for development and tests.
 
-v1 documents (`version: 1`, `nodes[]`) are still accepted. They are converted on load with a warning; use `npm run convert-v1` to convert files.
+Only v2 is accepted. A legacy v1 document (`version: 1`, `nodes[]`) is rejected with a message asking for a v2 export from the data service.
+
+### Serving requirements (data service)
+
+- Serve the scene document as `application/json`. Relative `buffers[].uri`, `gltf` URIs and `propertiesUri` are resolved against the document's final URL, after redirects.
+- If the service is on another origin, enable CORS (`GET`) for the document, its buffers, glTF assets and the properties endpoint.
+- The engine is pointed at the service with `?scene=<url>` or the `VITE_SCENE_URL` build variable.
 
 ---
 
@@ -44,7 +57,7 @@ type SceneDocumentV2 = {
 }
 ```
 
-The engine applies the `coordinateSystem` conversion once, at the model root: it scales to meters and, for Z-up documents, rotates −90° about X. Producers can therefore send Revit-native feet and Z-up without converting any vertices.
+`coordinateSystem` describes the data as sent; it is not a conversion request. The engine only places the model in its scene by applying one root transform: scale to meters and, for Z-up documents, rotate −90° about X. The service can therefore send Revit-native feet and Z-up as is.
 
 ### 1.1 Geometry
 
@@ -172,7 +185,9 @@ The top bar shows the counts of elements, draw calls, skipped elements and warni
 
 ---
 
-## 3. Extraction guide (Revit side)
+## 3. Producer notes (for the data service)
+
+These notes are guidance for the data service's Revit extraction. None of this runs in the engine.
 
 Each element needs: **id + category + transform + one or more (triangle mesh, material) pairs**. Everything else is optional.
 

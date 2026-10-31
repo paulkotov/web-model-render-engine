@@ -2,7 +2,7 @@ import { readFile } from 'node:fs/promises'
 import path from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 import { describe, expect, it } from 'vitest'
-import { parseSceneDocument } from './loadScene'
+import { resolveScene } from './resolveScene'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 
@@ -19,7 +19,7 @@ describe.each([
   it('is a valid v2 document without warnings', async () => {
     const absolute = path.join(root, file)
     const json: unknown = JSON.parse(await readFile(absolute, 'utf8'))
-    const { scene, warnings, skippedElements } = await parseSceneDocument(json, {
+    const { scene, warnings, skippedElements } = await resolveScene(json, {
       baseUrl: pathToFileURL(absolute).href,
       fetchBuffer: readLocal,
     })

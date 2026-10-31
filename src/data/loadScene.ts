@@ -1,23 +1,11 @@
-import { adaptV1, isSceneDocumentV1 } from './adaptV1'
 import type { SceneLoadResult } from './resolvedScene'
-import { resolveScene, SceneValidationError, type ResolveOptions } from './resolveScene'
+import { resolveScene, SceneValidationError } from './resolveScene'
 import type { PropertyBag } from './sceneV2'
 
-/** Parse any supported document version and resolve it for the engine. */
-export async function parseSceneDocument(
-  input: unknown,
-  options: ResolveOptions = {},
-): Promise<SceneLoadResult> {
-  if (isSceneDocumentV1(input)) {
-    const result = await resolveScene(adaptV1(input), options)
-    result.warnings.unshift(
-      'Scene v1 document was converted to v2 on load; update the exporter to v2',
-    )
-    return result
-  }
-  return resolveScene(input, options)
-}
-
+/**
+ * Scene documents come from the separate data service (Revit extraction and
+ * conversion). The engine only fetches, validates and renders them.
+ */
 export async function loadSceneFromUrl(
   url: string,
   signal?: AbortSignal,
@@ -31,7 +19,7 @@ export async function loadSceneFromUrl(
   }
   const json = await readJson(response, url)
   const baseUrl = response.url || new URL(url, globalThis.location?.href).href
-  return parseSceneDocument(json, { baseUrl, signal })
+  return resolveScene(json, { baseUrl, signal })
 }
 
 /** Local files have no base URL: buffers must be inline or `data:` URIs. */
@@ -42,7 +30,7 @@ export async function loadSceneFromFile(file: File): Promise<SceneLoadResult> {
   } catch {
     throw new SceneValidationError(`${file.name} is not valid JSON`)
   }
-  return parseSceneDocument(json)
+  return resolveScene(json)
 }
 
 export async function loadPropertyBags(

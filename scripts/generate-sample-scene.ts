@@ -1,6 +1,7 @@
 /**
- * Writes public/scenes/sample-block.{scene.json,bin,properties.json}: a
- * three-level block in Revit-native units (feet, Z-up) that exercises the v2
+ * Dev/test fixture, not a converter: real scenes come from the separate data
+ * service. Writes public/scenes/sample-block.{scene.json,bin,properties.json},
+ * a three-level block in Revit-native units (feet, Z-up) that exercises the v2
  * contract — binary buffers, shared geometry/materials (instancing), multi-part
  * elements, rotated instance matrices, transparency and lazy properties.
  *

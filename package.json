@@ -9,8 +9,7 @@
     "lint": "oxlint",
     "test": "vitest run",
     "preview": "vite preview",
-    "generate-sample": "tsx scripts/generate-sample-scene.ts",
-    "convert-v1": "tsx scripts/convert-v1-scene.ts"
+    "generate-sample": "tsx scripts/generate-sample-scene.ts"
   },
   "dependencies": {
     "react": "^19.2.8",

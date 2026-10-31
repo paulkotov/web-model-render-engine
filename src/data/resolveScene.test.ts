@@ -36,6 +36,10 @@ describe('resolveScene — document rejection', () => {
     await expect(resolveScene(doc)).rejects.toThrow(/Duplicate id "e1" in "elements"/)
   })
 
+  it('rejects legacy v1 documents with a pointer to the data service', async () => {
+    await expect(resolveScene({ version: 1, nodes: [] })).rejects.toThrow(/data service/)
+  })
+
   it('rejects non-objects', async () => {
     await expect(resolveScene(null)).rejects.toBeInstanceOf(SceneValidationError)
   })
