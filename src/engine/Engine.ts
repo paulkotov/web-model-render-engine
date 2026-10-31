@@ -1,168 +1,179 @@
 import * as THREE from 'three'
-import type { SceneDocumentV1 } from '../data/scene'
-import { attachOrbitControls, type OrbitHandle } from './Controls'
-import { buildSceneFromDocument } from './SceneBuilder'
-import { SelectionController } from './Selection'
+import type { ResolvedScene } from '../data/resolvedScene'
+import { createOrbitControls, fitControls } from './Controls'
+import { Environment } from './Environment'
+import { buildModel, elementIndexOf, type BuiltModel, type LoadGltf } from './SceneBuilder'
+import { Highlight, Picker } from './Selection'
 
 export type EngineEvents = {
-  onSelect: (elementId: string | null) => void
+  /** Clicked element id, or null for empty space. Selection itself is set via `setSelection`. */
+  onPick: (elementId: string | null) => void
+}
+
+export type RenderReport = {
+  drawCalls: number
+  warnings: string[]
+}
+
+const loadGltfOnDemand: LoadGltf = async (uri) => {
+  const { GLTFLoader } = await import('three/addons/loaders/GLTFLoader.js')
+  return (await new GLTFLoader().loadAsync(uri)).scene
 }
 
 /**
- * Three.js runtime. Consumes SceneDocumentV1 only — never SQL / domain rows.
+ * Three.js runtime. Consumes a resolved scene only — never SQL or Revit data.
+ * Renders on demand: frames are drawn only after camera, scene or size changes.
  */
 export class Engine {
-  readonly scene: THREE.Scene
-  readonly camera: THREE.PerspectiveCamera
-  readonly renderer: THREE.WebGLRenderer
-  readonly root: THREE.Group
-  readonly selection: SelectionController
-
   private readonly host: HTMLElement
   private readonly events: EngineEvents
-  private readonly controls: OrbitHandle
-  private readonly clock = new THREE.Clock()
-  private raf = 0
-  private disposed = false
-  private resizeObserver: ResizeObserver | null = null
+  private readonly loadGltf: LoadGltf
+  private readonly scene = new THREE.Scene()
+  private readonly camera: THREE.PerspectiveCamera
+  private readonly renderer: THREE.WebGLRenderer
+  private readonly controls: ReturnType<typeof createOrbitControls>
+  private readonly environment: Environment
+  private readonly picker: Picker
+  private readonly highlight = new Highlight()
+  private readonly resizeObserver: ResizeObserver
 
-  constructor(host: HTMLElement, events: EngineEvents) {
+  private model: BuiltModel | null = null
+  private elements: ResolvedScene['elements'] = []
+  private indexById = new Map<string, number>()
+  private selectedId: string | null = null
+  private loadToken = 0
+  private frame = 0
+  private disposed = false
+
+  constructor(host: HTMLElement, events: EngineEvents, options: { loadGltf?: LoadGltf } = {}) {
     this.host = host
     this.events = events
+    this.loadGltf = options.loadGltf ?? loadGltfOnDemand
 
-    this.scene = new THREE.Scene()
-    this.scene.background = new THREE.Color('#d8e0e4')
-    this.scene.fog = new THREE.Fog('#d8e0e4', 28, 70)
-
-    const w = host.clientWidth
-    const h = host.clientHeight
-    this.camera = new THREE.PerspectiveCamera(45, w / Math.max(h, 1), 0.1, 200)
+    this.camera = new THREE.PerspectiveCamera(45, 1, 0.1, 1000)
     this.camera.position.set(14, 12, 16)
 
-    this.renderer = new THREE.WebGLRenderer({ antialias: true, alpha: false })
+    this.renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' })
     this.renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2))
-    this.renderer.setSize(w, h)
     this.renderer.shadowMap.enabled = true
     this.renderer.shadowMap.type = THREE.PCFSoftShadowMap
     host.appendChild(this.renderer.domElement)
 
-    this.root = new THREE.Group()
-    this.root.name = 'model-root'
-    this.scene.add(this.root)
-
-    this.addEnvironment()
-    this.controls = attachOrbitControls(this.camera, this.renderer.domElement)
-    this.selection = new SelectionController(this.camera, this.root, (id) => {
-      this.events.onSelect(id)
+    this.environment = new Environment(this.scene)
+    this.controls = createOrbitControls(this.camera, this.renderer.domElement)
+    this.controls.addEventListener('change', this.requestRender)
+    this.picker = new Picker(this.camera, this.renderer.domElement, (hit) => {
+      const index = hit ? elementIndexOf(hit) : null
+      this.events.onPick(index === null ? null : (this.elements[index]?.id ?? null))
     })
-    this.selection.bind(this.renderer.domElement)
 
-    this.resizeObserver = new ResizeObserver(() => this.resize())
+    this.resizeObserver = new ResizeObserver(this.resize)
     this.resizeObserver.observe(host)
-
-    this.loop()
+    this.resize()
   }
 
-  /** Draw path entry: scene JSON → meshes. */
-  loadScene(document: SceneDocumentV1): void {
-    this.selection.clear()
-    while (this.root.children.length > 0) {
-      const child = this.root.children[0]!
-      this.root.remove(child)
-      disposeObject(child)
+  /** Resolves to null when superseded by a newer load or disposal. */
+  async loadScene(scene: ResolvedScene): Promise<RenderReport | null> {
+    const token = ++this.loadToken
+    const model = await buildModel(scene, { loadGltf: this.loadGltf })
+    if (this.disposed || token !== this.loadToken) {
+      model.dispose()
+      return null
     }
-    buildSceneFromDocument(this.root, document)
-    this.frameModel()
+
+    this.unloadModel()
+    this.model = model
+    this.elements = scene.elements
+    this.indexById = new Map(scene.elements.map((element, index) => [element.id, index]))
+    this.scene.add(model.root)
+    model.root.add(this.highlight.group)
+    this.picker.setPickables(model.pickables)
+
+    const box = new THREE.Box3().setFromObject(model.root)
+    if (box.isEmpty()) box.setFromCenterAndSize(new THREE.Vector3(), new THREE.Vector3(10, 10, 10))
+    this.environment.fit(box)
+    this.frameBox(box)
+    this.applySelection()
+    this.requestRender()
+
+    return { drawCalls: model.drawCalls, warnings: model.warnings }
+  }
+
+  setSelection(elementId: string | null): void {
+    if (elementId === this.selectedId) return
+    this.selectedId = elementId
+    this.applySelection()
+    this.requestRender()
   }
 
   dispose(): void {
     if (this.disposed) return
     this.disposed = true
-    cancelAnimationFrame(this.raf)
-    this.resizeObserver?.disconnect()
-    this.selection.unbind(this.renderer.domElement)
+    cancelAnimationFrame(this.frame)
+    this.resizeObserver.disconnect()
+    this.controls.removeEventListener('change', this.requestRender)
     this.controls.dispose()
+    this.picker.dispose()
+    this.unloadModel()
+    this.highlight.dispose()
+    this.environment.dispose()
     this.renderer.dispose()
-    this.host.replaceChildren()
+    this.renderer.forceContextLoss()
+    this.renderer.domElement.remove()
   }
 
-  private addEnvironment(): void {
-    const hemi = new THREE.HemisphereLight('#f4f7f8', '#6d7a80', 0.85)
-    this.scene.add(hemi)
-
-    const key = new THREE.DirectionalLight('#ffffff', 1.15)
-    key.position.set(10, 18, 8)
-    key.castShadow = true
-    key.shadow.mapSize.set(2048, 2048)
-    key.shadow.camera.near = 1
-    key.shadow.camera.far = 60
-    key.shadow.camera.left = -20
-    key.shadow.camera.right = 20
-    key.shadow.camera.top = 20
-    key.shadow.camera.bottom = -20
-    this.scene.add(key)
-
-    const grid = new THREE.GridHelper(40, 40, '#9aa7ad', '#c5ced1')
-    this.scene.add(grid)
-
-    const ground = new THREE.Mesh(
-      new THREE.PlaneGeometry(80, 80),
-      new THREE.MeshStandardMaterial({
-        color: '#cfd8dc',
-        roughness: 0.95,
-        metalness: 0.02,
-      }),
-    )
-    ground.rotation.x = -Math.PI / 2
-    ground.position.y = -0.01
-    ground.receiveShadow = true
-    this.scene.add(ground)
+  private applySelection(): void {
+    if (!this.model) return
+    const index = this.selectedId === null ? undefined : this.indexById.get(this.selectedId)
+    if (index === undefined) this.highlight.clear()
+    else this.highlight.show(this.model.partsOf(index))
   }
 
-  private frameModel(): void {
-    const box = new THREE.Box3().setFromObject(this.root)
-    if (box.isEmpty()) return
-    const size = box.getSize(new THREE.Vector3())
+  private unloadModel(): void {
+    if (!this.model) return
+    this.highlight.clear()
+    this.picker.setPickables([])
+    this.scene.remove(this.model.root)
+    this.model.dispose()
+    this.model = null
+  }
+
+  private frameBox(box: THREE.Box3): void {
     const center = box.getCenter(new THREE.Vector3())
-    const maxDim = Math.max(size.x, size.y, size.z, 1)
-    const dist = maxDim * 1.6
-    this.controls.target.copy(center)
-    this.camera.position.set(
-      center.x + dist,
-      center.y + dist * 0.7,
-      center.z + dist,
-    )
-    this.camera.near = Math.max(dist / 100, 0.05)
-    this.camera.far = dist * 20
+    const radius = Math.max(box.getBoundingSphere(new THREE.Sphere()).radius, 0.5)
+    const halfFov = THREE.MathUtils.degToRad(this.camera.fov / 2)
+    const distance = (radius / Math.sin(halfFov)) * 1.05
+    const direction = new THREE.Vector3(1, 0.65, 1).normalize()
+
+    this.camera.position.copy(center).addScaledVector(direction, distance)
+    this.camera.near = radius * 0.002
+    this.camera.far = radius * 40
     this.camera.updateProjectionMatrix()
+    this.controls.target.copy(center)
+    fitControls(this.controls, radius)
     this.controls.update()
   }
 
-  private resize(): void {
-    const w = this.host.clientWidth
-    const h = Math.max(this.host.clientHeight, 1)
-    this.camera.aspect = w / h
-    this.camera.updateProjectionMatrix()
-    this.renderer.setSize(w, h)
+  private requestRender = (): void => {
+    if (this.frame || this.disposed) return
+    this.frame = requestAnimationFrame(this.renderFrame)
   }
 
-  private loop = (): void => {
-    if (this.disposed) return
-    this.raf = requestAnimationFrame(this.loop)
-    const t = this.clock.getElapsedTime()
-    this.selection.tick(t)
+  private renderFrame = (): void => {
+    this.frame = 0
+    // With damping, update() keeps emitting "change" until motion settles.
     this.controls.update()
     this.renderer.render(this.scene, this.camera)
   }
-}
 
-function disposeObject(object: THREE.Object3D): void {
-  object.traverse((child) => {
-    const mesh = child as THREE.Mesh
-    if (mesh.geometry) mesh.geometry.dispose()
-    const material = mesh.material
-    if (!material) return
-    if (Array.isArray(material)) material.forEach((m) => m.dispose())
-    else material.dispose()
-  })
+  private resize = (): void => {
+    const width = Math.max(this.host.clientWidth, 1)
+    const height = Math.max(this.host.clientHeight, 1)
+    this.camera.aspect = width / height
+    this.camera.updateProjectionMatrix()
+    this.renderer.setSize(width, height, false)
+    // Resizing clears the canvas; draw now to avoid a blank frame.
+    cancelAnimationFrame(this.frame)
+    this.renderFrame()
+  }
 }

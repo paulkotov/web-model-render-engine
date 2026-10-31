@@ -1,4 +1,4 @@
-/** Scene JSON v1 — the only document the Three.js engine draws from. */
+/** Legacy scene document v1. Accepted on load and converted by `adaptV1`. */
 
 export type Vec3 = [number, number, number]
 

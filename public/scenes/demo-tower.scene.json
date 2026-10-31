@@ -1,546 +1,575 @@
 {
-  "version": 1,
+  "format": "web-model-renderer/scene",
+  "version": 2,
   "project": {
     "id": "proj-demo-tower",
     "name": "Demo Tower / Демо-башня",
-    "sourceRevit": "DemoTower.rvt",
+    "source": "DemoTower.rvt",
     "exportedAt": "2026-10-10T12:00:00Z"
   },
-  "units": "meters",
-  "upAxis": "y",
-  "nodes": [
+  "coordinateSystem": {
+    "units": "meters",
+    "upAxis": "y"
+  },
+  "geometries": [
+    {
+      "id": "box-0.4x3.2x0.4",
+      "kind": "box",
+      "size": [
+        0.4,
+        3.2,
+        0.4
+      ]
+    },
+    {
+      "id": "mesh-el-door-1",
+      "kind": "mesh",
+      "positions": [
+        0.4575,
+        -1.067,
+        -0.04,
+        0.4575,
+        1.067,
+        -0.04,
+        0.4575,
+        1.067,
+        0.04,
+        0.4575,
+        -1.067,
+        0.04,
+        -0.4575,
+        -1.067,
+        0.04,
+        -0.4575,
+        1.067,
+        0.04,
+        -0.4575,
+        1.067,
+        -0.04,
+        -0.4575,
+        -1.067,
+        -0.04,
+        -0.4575,
+        1.067,
+        -0.04,
+        -0.4575,
+        1.067,
+        0.04,
+        0.4575,
+        1.067,
+        0.04,
+        0.4575,
+        1.067,
+        -0.04,
+        -0.4575,
+        -1.067,
+        0.04,
+        -0.4575,
+        -1.067,
+        -0.04,
+        0.4575,
+        -1.067,
+        -0.04,
+        0.4575,
+        -1.067,
+        0.04,
+        -0.4575,
+        -1.067,
+        0.04,
+        0.4575,
+        -1.067,
+        0.04,
+        0.4575,
+        1.067,
+        0.04,
+        -0.4575,
+        1.067,
+        0.04,
+        0.4575,
+        -1.067,
+        -0.04,
+        -0.4575,
+        -1.067,
+        -0.04,
+        -0.4575,
+        1.067,
+        -0.04,
+        0.4575,
+        1.067,
+        -0.04
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        12,
+        14,
+        15,
+        16,
+        17,
+        18,
+        16,
+        18,
+        19,
+        20,
+        21,
+        22,
+        20,
+        22,
+        23
+      ],
+      "normals": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        -1
+      ]
+    },
+    {
+      "id": "box-12x0.3x12",
+      "kind": "box",
+      "size": [
+        12,
+        0.3,
+        12
+      ]
+    },
+    {
+      "id": "box-12x3.2x0.2",
+      "kind": "box",
+      "size": [
+        12,
+        3.2,
+        0.2
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "id": "mat-5c6b73-0.72-0.08",
+      "name": "Columns #5c6b73",
+      "color": "#5c6b73",
+      "roughness": 0.72,
+      "metalness": 0.08
+    },
+    {
+      "id": "mat-2f6f6a-0.72-0.08",
+      "name": "Doors #2f6f6a",
+      "color": "#2f6f6a",
+      "roughness": 0.72,
+      "metalness": 0.08
+    },
+    {
+      "id": "mat-8a8478-0.72-0.08",
+      "name": "Floors #8a8478",
+      "color": "#8a8478",
+      "roughness": 0.72,
+      "metalness": 0.08
+    },
+    {
+      "id": "mat-c4b8a8-0.72-0.08",
+      "name": "Walls #c4b8a8",
+      "color": "#c4b8a8",
+      "roughness": 0.72,
+      "metalness": 0.08
+    }
+  ],
+  "elements": [
     {
       "id": "el-col-a",
       "name": "C1",
       "categoryId": "OST_Columns",
-      "categoryName": "Columns",
-      "categoryNameRu": "Колонны",
       "levelId": "lvl-0",
-      "levelName": "Level 0 / Уровень 0",
-      "familyId": "fam-col",
-      "familyName": "Rectangular Column",
       "familyTypeId": "ft-col-400",
-      "familyTypeName": "400×400",
-      "transform": {
-        "position": [
-          -3,
-          1.75,
-          -3
-        ],
-        "rotationEulerDeg": [
-          0,
-          0,
-          0
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "geometry": {
-        "kind": "box",
-        "size": [
-          0.4,
-          3.2,
-          0.4
-        ]
-      },
-      "material": {
-        "color": "#5c6b73",
-        "roughness": 0.72,
-        "metalness": 0.08
-      },
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -3,
+        1.75,
+        -3,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "box-0.4x3.2x0.4",
+          "materialId": "mat-5c6b73-0.72-0.08"
+        }
+      ],
       "propertyRef": "el-col-a"
     },
     {
       "id": "el-col-b",
       "name": "C2",
       "categoryId": "OST_Columns",
-      "categoryName": "Columns",
-      "categoryNameRu": "Колонны",
       "levelId": "lvl-0",
-      "levelName": "Level 0 / Уровень 0",
-      "familyId": "fam-col",
-      "familyName": "Rectangular Column",
       "familyTypeId": "ft-col-400",
-      "familyTypeName": "400×400",
-      "transform": {
-        "position": [
-          3,
-          1.75,
-          3
-        ],
-        "rotationEulerDeg": [
-          0,
-          0,
-          0
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "geometry": {
-        "kind": "box",
-        "size": [
-          0.4,
-          3.2,
-          0.4
-        ]
-      },
-      "material": {
-        "color": "#5c6b73",
-        "roughness": 0.72,
-        "metalness": 0.08
-      },
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        3,
+        1.75,
+        3,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "box-0.4x3.2x0.4",
+          "materialId": "mat-5c6b73-0.72-0.08"
+        }
+      ],
       "propertyRef": "el-col-b"
     },
     {
       "id": "el-door-1",
       "name": "Door 1",
       "categoryId": "OST_Doors",
-      "categoryName": "Doors",
-      "categoryNameRu": "Двери",
       "levelId": "lvl-0",
-      "levelName": "Level 0 / Уровень 0",
-      "familyId": "fam-door",
-      "familyName": "Single-Flush",
       "familyTypeId": "ft-door-0915",
-      "familyTypeName": "0915 × 2134 mm",
-      "transform": {
-        "position": [
-          0,
-          1.067,
-          5.85
-        ],
-        "rotationEulerDeg": [
-          0,
-          0,
-          0
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "geometry": {
-        "kind": "mesh",
-        "positions": [
-          0.4575,
-          -1.067,
-          -0.04,
-          0.4575,
-          1.067,
-          -0.04,
-          0.4575,
-          1.067,
-          0.04,
-          0.4575,
-          -1.067,
-          0.04,
-          -0.4575,
-          -1.067,
-          0.04,
-          -0.4575,
-          1.067,
-          0.04,
-          -0.4575,
-          1.067,
-          -0.04,
-          -0.4575,
-          -1.067,
-          -0.04,
-          -0.4575,
-          1.067,
-          -0.04,
-          -0.4575,
-          1.067,
-          0.04,
-          0.4575,
-          1.067,
-          0.04,
-          0.4575,
-          1.067,
-          -0.04,
-          -0.4575,
-          -1.067,
-          0.04,
-          -0.4575,
-          -1.067,
-          -0.04,
-          0.4575,
-          -1.067,
-          -0.04,
-          0.4575,
-          -1.067,
-          0.04,
-          -0.4575,
-          -1.067,
-          0.04,
-          0.4575,
-          -1.067,
-          0.04,
-          0.4575,
-          1.067,
-          0.04,
-          -0.4575,
-          1.067,
-          0.04,
-          0.4575,
-          -1.067,
-          -0.04,
-          -0.4575,
-          -1.067,
-          -0.04,
-          -0.4575,
-          1.067,
-          -0.04,
-          0.4575,
-          1.067,
-          -0.04
-        ],
-        "indices": [
-          0,
-          1,
-          2,
-          0,
-          2,
-          3,
-          4,
-          5,
-          6,
-          4,
-          6,
-          7,
-          8,
-          9,
-          10,
-          8,
-          10,
-          11,
-          12,
-          13,
-          14,
-          12,
-          14,
-          15,
-          16,
-          17,
-          18,
-          16,
-          18,
-          19,
-          20,
-          21,
-          22,
-          20,
-          22,
-          23
-        ],
-        "normals": [
-          1,
-          0,
-          0,
-          1,
-          0,
-          0,
-          1,
-          0,
-          0,
-          1,
-          0,
-          0,
-          -1,
-          0,
-          0,
-          -1,
-          0,
-          0,
-          -1,
-          0,
-          0,
-          -1,
-          0,
-          0,
-          0,
-          1,
-          0,
-          0,
-          1,
-          0,
-          0,
-          1,
-          0,
-          0,
-          1,
-          0,
-          0,
-          -1,
-          0,
-          0,
-          -1,
-          0,
-          0,
-          -1,
-          0,
-          0,
-          -1,
-          0,
-          0,
-          0,
-          1,
-          0,
-          0,
-          1,
-          0,
-          0,
-          1,
-          0,
-          0,
-          1,
-          0,
-          0,
-          -1,
-          0,
-          0,
-          -1,
-          0,
-          0,
-          -1,
-          0,
-          0,
-          -1
-        ]
-      },
-      "material": {
-        "color": "#2f6f6a",
-        "roughness": 0.72,
-        "metalness": 0.08
-      },
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1.067,
+        5.85,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "mesh-el-door-1",
+          "materialId": "mat-2f6f6a-0.72-0.08"
+        }
+      ],
       "propertyRef": "el-door-1"
     },
     {
       "id": "el-floor-0",
       "name": "Floor 0",
       "categoryId": "OST_Floors",
-      "categoryName": "Floors",
-      "categoryNameRu": "Перекрытия",
       "levelId": "lvl-0",
-      "levelName": "Level 0 / Уровень 0",
-      "familyId": "fam-floor",
-      "familyName": "Floor",
       "familyTypeId": "ft-floor-300",
-      "familyTypeName": "Generic 300mm",
-      "transform": {
-        "position": [
-          0,
-          0.15,
-          0
-        ],
-        "rotationEulerDeg": [
-          0,
-          0,
-          0
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "geometry": {
-        "kind": "box",
-        "size": [
-          12,
-          0.3,
-          12
-        ]
-      },
-      "material": {
-        "color": "#8a8478",
-        "roughness": 0.72,
-        "metalness": 0.08
-      },
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0.15,
+        0,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "box-12x0.3x12",
+          "materialId": "mat-8a8478-0.72-0.08"
+        }
+      ],
       "propertyRef": "el-floor-0"
     },
     {
       "id": "el-wall-e",
       "name": "Wall East",
       "categoryId": "OST_Walls",
-      "categoryName": "Walls",
-      "categoryNameRu": "Стены",
       "levelId": "lvl-0",
-      "levelName": "Level 0 / Уровень 0",
-      "familyId": "fam-wall",
-      "familyName": "Basic Wall",
       "familyTypeId": "ft-wall-200",
-      "familyTypeName": "Generic - 200mm",
-      "transform": {
-        "position": [
-          5.9,
-          1.75,
-          0
-        ],
-        "rotationEulerDeg": [
-          0,
-          90,
-          0
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "geometry": {
-        "kind": "box",
-        "size": [
-          12,
-          3.2,
-          0.2
-        ]
-      },
-      "material": {
-        "color": "#c4b8a8",
-        "roughness": 0.72,
-        "metalness": 0.08
-      },
+      "matrix": [
+        2.220446049250313e-16,
+        0,
+        -1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2.220446049250313e-16,
+        0,
+        5.9,
+        1.75,
+        0,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "box-12x3.2x0.2",
+          "materialId": "mat-c4b8a8-0.72-0.08"
+        }
+      ],
       "propertyRef": "el-wall-e"
     },
     {
       "id": "el-wall-n",
       "name": "Wall North",
       "categoryId": "OST_Walls",
-      "categoryName": "Walls",
-      "categoryNameRu": "Стены",
       "levelId": "lvl-0",
-      "levelName": "Level 0 / Уровень 0",
-      "familyId": "fam-wall",
-      "familyName": "Basic Wall",
       "familyTypeId": "ft-wall-200",
-      "familyTypeName": "Generic - 200mm",
-      "transform": {
-        "position": [
-          0,
-          1.75,
-          -5.9
-        ],
-        "rotationEulerDeg": [
-          0,
-          0,
-          0
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "geometry": {
-        "kind": "box",
-        "size": [
-          12,
-          3.2,
-          0.2
-        ]
-      },
-      "material": {
-        "color": "#c4b8a8",
-        "roughness": 0.72,
-        "metalness": 0.08
-      },
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1.75,
+        -5.9,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "box-12x3.2x0.2",
+          "materialId": "mat-c4b8a8-0.72-0.08"
+        }
+      ],
       "propertyRef": "el-wall-n"
     },
     {
       "id": "el-wall-s",
       "name": "Wall South",
       "categoryId": "OST_Walls",
-      "categoryName": "Walls",
-      "categoryNameRu": "Стены",
       "levelId": "lvl-0",
-      "levelName": "Level 0 / Уровень 0",
-      "familyId": "fam-wall",
-      "familyName": "Basic Wall",
       "familyTypeId": "ft-wall-200",
-      "familyTypeName": "Generic - 200mm",
-      "transform": {
-        "position": [
-          0,
-          1.75,
-          5.9
-        ],
-        "rotationEulerDeg": [
-          0,
-          0,
-          0
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "geometry": {
-        "kind": "box",
-        "size": [
-          12,
-          3.2,
-          0.2
-        ]
-      },
-      "material": {
-        "color": "#c4b8a8",
-        "roughness": 0.72,
-        "metalness": 0.08
-      },
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1.75,
+        5.9,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "box-12x3.2x0.2",
+          "materialId": "mat-c4b8a8-0.72-0.08"
+        }
+      ],
       "propertyRef": "el-wall-s"
     },
     {
       "id": "el-wall-w",
       "name": "Wall West",
       "categoryId": "OST_Walls",
-      "categoryName": "Walls",
-      "categoryNameRu": "Стены",
       "levelId": "lvl-0",
-      "levelName": "Level 0 / Уровень 0",
-      "familyId": "fam-wall",
-      "familyName": "Basic Wall",
       "familyTypeId": "ft-wall-200",
-      "familyTypeName": "Generic - 200mm",
-      "transform": {
-        "position": [
-          -5.9,
-          1.75,
-          0
-        ],
-        "rotationEulerDeg": [
-          0,
-          90,
-          0
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "geometry": {
-        "kind": "box",
-        "size": [
-          12,
-          3.2,
-          0.2
-        ]
-      },
-      "material": {
-        "color": "#c4b8a8",
-        "roughness": 0.72,
-        "metalness": 0.08
-      },
+      "matrix": [
+        2.220446049250313e-16,
+        0,
+        -1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2.220446049250313e-16,
+        0,
+        -5.9,
+        1.75,
+        0,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "box-12x3.2x0.2",
+          "materialId": "mat-c4b8a8-0.72-0.08"
+        }
+      ],
       "propertyRef": "el-wall-w"
+    }
+  ],
+  "categories": [
+    {
+      "id": "OST_Columns",
+      "name": "Columns",
+      "nameRu": "Колонны"
+    },
+    {
+      "id": "OST_Doors",
+      "name": "Doors",
+      "nameRu": "Двери"
+    },
+    {
+      "id": "OST_Floors",
+      "name": "Floors",
+      "nameRu": "Перекрытия"
+    },
+    {
+      "id": "OST_Walls",
+      "name": "Walls",
+      "nameRu": "Стены"
+    }
+  ],
+  "levels": [
+    {
+      "id": "lvl-0",
+      "name": "Level 0 / Уровень 0"
+    }
+  ],
+  "familyTypes": [
+    {
+      "id": "ft-col-400",
+      "familyName": "Rectangular Column",
+      "typeName": "400×400",
+      "categoryId": "OST_Columns"
+    },
+    {
+      "id": "ft-door-0915",
+      "familyName": "Single-Flush",
+      "typeName": "0915 × 2134 mm",
+      "categoryId": "OST_Doors"
+    },
+    {
+      "id": "ft-floor-300",
+      "familyName": "Floor",
+      "typeName": "Generic 300mm",
+      "categoryId": "OST_Floors"
+    },
+    {
+      "id": "ft-wall-200",
+      "familyName": "Basic Wall",
+      "typeName": "Generic - 200mm",
+      "categoryId": "OST_Walls"
     }
   ],
   "properties": {

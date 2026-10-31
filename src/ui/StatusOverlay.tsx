@@ -1,17 +1,19 @@
+import { memo } from 'react'
+
 type Props = {
   state: 'loading' | 'empty' | 'error'
-  message?: string
+  message?: string | null
   onRetry?: () => void
 }
 
-export function StatusOverlay({ state, message, onRetry }: Props) {
+export const StatusOverlay = memo(function StatusOverlay({ state, message, onRetry }: Props) {
   if (state === 'loading') {
     return (
       <div className="overlay" role="status" aria-live="polite">
         <div className="overlay-card">
           <div className="spinner" aria-hidden />
           <p className="overlay-title">Загрузка сцены…</p>
-          <p className="overlay-copy">Loading scene JSON (built from SQLite)</p>
+          <p className="overlay-copy">Loading and validating the scene document</p>
         </div>
       </div>
     )
@@ -23,13 +25,8 @@ export function StatusOverlay({ state, message, onRetry }: Props) {
         <div className="overlay-card">
           <p className="overlay-title">Нет элементов</p>
           <p className="overlay-copy">
-            This project has no meshes in the store yet.
+            {message ?? 'The scene document has no drawable elements.'}
           </p>
-          {onRetry ? (
-            <button type="button" className="btn" onClick={onRetry}>
-              Refresh
-            </button>
-          ) : null}
         </div>
       </div>
     )
@@ -38,7 +35,7 @@ export function StatusOverlay({ state, message, onRetry }: Props) {
   return (
     <div className="overlay" role="alert">
       <div className="overlay-card overlay-card-error">
-        <p className="overlay-title">Не удалось загрузить данные</p>
+        <p className="overlay-title">Не удалось загрузить сцену</p>
         <p className="overlay-copy">{message ?? 'Unknown error'}</p>
         {onRetry ? (
           <button type="button" className="btn" onClick={onRetry}>
@@ -48,4 +45,4 @@ export function StatusOverlay({ state, message, onRetry }: Props) {
       </div>
     </div>
   )
-}
+})

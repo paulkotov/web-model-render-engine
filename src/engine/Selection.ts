@@ -1,80 +1,115 @@
 import * as THREE from 'three'
-import type { Object3D, PerspectiveCamera } from 'three'
+import type { ElementPartInstance } from './SceneBuilder'
 
-type SelectHandler = (elementId: string | null) => void
+const CLICK_TOLERANCE_PX = 5
+const ACCENT = '#1f6f68'
 
-export class SelectionController {
+/**
+ * Click (not drag) → raycast against pickables. Orbit drags never select.
+ */
+export class Picker {
   private readonly raycaster = new THREE.Raycaster()
   private readonly pointer = new THREE.Vector2()
-  private readonly camera: PerspectiveCamera
-  private readonly root: Object3D
-  private readonly onSelect: SelectHandler
-  private readonly onPointerDown: (event: PointerEvent) => void
-  private selected: THREE.Mesh | null = null
-  private baseEmissive = new THREE.Color('#000000')
+  private readonly camera: THREE.Camera
+  private readonly dom: HTMLElement
+  private readonly onPick: (hit: THREE.Intersection | null) => void
+  private pickables: THREE.Object3D[] = []
+  private down: { x: number; y: number; id: number } | null = null
 
   constructor(
-    camera: PerspectiveCamera,
-    root: Object3D,
-    onSelect: SelectHandler,
+    camera: THREE.Camera,
+    dom: HTMLElement,
+    onPick: (hit: THREE.Intersection | null) => void,
   ) {
     this.camera = camera
-    this.root = root
-    this.onSelect = onSelect
-    this.onPointerDown = (event) => this.handlePointerDown(event)
+    this.dom = dom
+    this.onPick = onPick
+    dom.addEventListener('pointerdown', this.handleDown)
+    dom.addEventListener('pointerup', this.handleUp)
   }
 
-  bind(domElement: HTMLElement): void {
-    domElement.addEventListener('pointerdown', this.onPointerDown)
+  setPickables(objects: THREE.Object3D[]): void {
+    this.pickables = objects
   }
 
-  unbind(domElement: HTMLElement): void {
-    domElement.removeEventListener('pointerdown', this.onPointerDown)
+  dispose(): void {
+    this.dom.removeEventListener('pointerdown', this.handleDown)
+    this.dom.removeEventListener('pointerup', this.handleUp)
+    this.pickables = []
+  }
+
+  private handleDown = (event: PointerEvent): void => {
+    this.down =
+      event.button === 0 ? { x: event.clientX, y: event.clientY, id: event.pointerId } : null
+  }
+
+  private handleUp = (event: PointerEvent): void => {
+    const down = this.down
+    this.down = null
+    if (!down || down.id !== event.pointerId) return
+    if (Math.hypot(event.clientX - down.x, event.clientY - down.y) > CLICK_TOLERANCE_PX) return
+
+    const rect = this.dom.getBoundingClientRect()
+    this.pointer.set(
+      ((event.clientX - rect.left) / rect.width) * 2 - 1,
+      -((event.clientY - rect.top) / rect.height) * 2 + 1,
+    )
+    this.raycaster.setFromCamera(this.pointer, this.camera)
+    const [hit] = this.raycaster.intersectObjects(this.pickables, false)
+    this.onPick(hit ?? null)
+  }
+}
+
+/**
+ * Draws the selected element as a translucent overlay with edges on top of
+ * the model. Model materials are shared between elements, so they are never
+ * modified.
+ */
+export class Highlight {
+  readonly group = new THREE.Group()
+  private readonly fill = new THREE.MeshBasicMaterial({
+    color: ACCENT,
+    transparent: true,
+    opacity: 0.35,
+    depthWrite: false,
+    polygonOffset: true,
+    polygonOffsetFactor: -1,
+    polygonOffsetUnits: -1,
+    side: THREE.DoubleSide,
+  })
+  private readonly edges = new THREE.LineBasicMaterial({ color: ACCENT })
+  private edgeGeometries: THREE.EdgesGeometry[] = []
+
+  constructor() {
+    this.group.name = 'selection-overlay'
+    this.group.renderOrder = 10
+  }
+
+  show(parts: ElementPartInstance[]): void {
+    this.clear()
+    for (const { geometry, matrix } of parts) {
+      const fill = new THREE.Mesh(geometry, this.fill)
+      const edgeGeometry = new THREE.EdgesGeometry(geometry, 30)
+      this.edgeGeometries.push(edgeGeometry)
+      const lines = new THREE.LineSegments(edgeGeometry, this.edges)
+      for (const object of [fill, lines]) {
+        object.matrixAutoUpdate = false
+        object.matrix.copy(matrix)
+        object.renderOrder = 10
+        this.group.add(object)
+      }
+    }
   }
 
   clear(): void {
-    this.applyHighlight(null)
-    this.onSelect(null)
+    this.group.clear()
+    this.edgeGeometries.forEach((g) => g.dispose())
+    this.edgeGeometries = []
   }
 
-  tick(time: number): void {
-    if (!this.selected) return
-    const material = this.selected.material as THREE.MeshStandardMaterial
-    const pulse = 0.18 + Math.sin(time * 3.2) * 0.1
-    material.emissive.setRGB(pulse * 0.15, pulse * 0.45, pulse * 0.4)
-  }
-
-  private handlePointerDown(event: PointerEvent): void {
-    if (event.button !== 0) return
-    const canvas = event.currentTarget as HTMLElement
-    const rect = canvas.getBoundingClientRect()
-    this.pointer.x = ((event.clientX - rect.left) / rect.width) * 2 - 1
-    this.pointer.y = -((event.clientY - rect.top) / rect.height) * 2 + 1
-    this.raycaster.setFromCamera(this.pointer, this.camera)
-    const hits = this.raycaster.intersectObjects(this.root.children, true)
-    const hit = hits.find((h) => Boolean(h.object.userData.elementId))
-    if (!hit) {
-      this.applyHighlight(null)
-      this.onSelect(null)
-      return
-    }
-    const mesh = hit.object as THREE.Mesh
-    this.applyHighlight(mesh)
-    this.onSelect(String(mesh.userData.elementId))
-  }
-
-  private applyHighlight(mesh: THREE.Mesh | null): void {
-    if (this.selected) {
-      const prev = this.selected.material as THREE.MeshStandardMaterial
-      prev.emissive.copy(this.baseEmissive)
-      prev.emissiveIntensity = 1
-    }
-    this.selected = mesh
-    if (mesh) {
-      const material = mesh.material as THREE.MeshStandardMaterial
-      this.baseEmissive.copy(material.emissive)
-      material.emissive.set('#1f6f68')
-      material.emissiveIntensity = 0.55
-    }
+  dispose(): void {
+    this.clear()
+    this.fill.dispose()
+    this.edges.dispose()
   }
 }

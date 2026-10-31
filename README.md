@@ -1,18 +1,12 @@
-# Kotov Engine
+# Three.js Engine
 
-View-only Three.js building viewer for Paul Kotov.
-
-**Architectural invariant:** Three.js never talks to the database.
+View-only Three.js renderer for building models. It draws a **scene document** produced outside this repo. In practice that means Revit data that was extracted, stored in SQL and exported. The engine never talks to Revit or the database.
 
 ```text
-SQLite domain model → scene JSON → Three.js meshes
+Revit ──extract──▶ SQL (external) ──export──▶ scene document v2 ──▶ this engine (Three.js)
 ```
 
-**MVP domain DB recommendation: SQLite** (not Mongo). Relational BIM refs (families/types/instances, shared materials/geometry) + one local file beat a document store for this view-only pipeline. Revisit Mongo only if raw nested MCP dumps must be stored as-is; grow to Postgres with the same schema when hosting needs it. Details in the project architecture plan.
-
-- **SQLite** stores the fuller Revit-oriented domain: families/types/instances, parameters, materials, levels/categories, geometry assets.
-- A server transform builds a versioned **scene JSON** document.
-- The engine loads **only** that JSON to draw the scene.
+The data contract, with geometry, materials, element transforms, validation rules and a Revit extraction guide, is in [`docs/scene-contract.md`](docs/scene-contract.md).
 
 ## Run
 
@@ -23,42 +17,47 @@ npm run dev
 
 Open [http://127.0.0.1:4731](http://127.0.0.1:4731).
 
-On first boot the app creates `data/kotov-engine.sqlite` from the seed.
+## Choosing a scene
 
-## Useful commands
+The scene document is resolved in this order:
 
-| Command | Description |
-| --- | --- |
-| `npm run dev` | Vite + `/api/*` on port **4731** |
-| `npm run export-scene` | Write `public/scenes/demo-tower.scene.json` from SQLite |
-| `npm run build` | Typecheck + production build |
-| `npm run lint` | Oxlint |
+1. `?scene=<url>`, e.g. `/?scene=/scenes/sample-block.scene.json` or any CORS-enabled URL
+2. `VITE_SCENE_URL` (build-time env)
+3. `public/scenes/demo-tower.scene.json`
 
-## API (read-only)
+The top bar also switches between the bundled samples and opens a local `.json` file. A local file has no base URL, so its binary buffers must be `data:` URIs.
 
-- `GET /api/health`
-- `GET /api/demo/project`
-- `GET /api/projects/:id/scene` — **scene JSON** (draw input)
-- `GET /api/elements/:id` — property bag from domain SQL (UI optional; not used by the engine)
+| Sample                                    | What it shows                                                                              |
+| ----------------------------------------- | ------------------------------------------------------------------------------------------ |
+| `public/scenes/demo-tower.scene.json`     | meters, Y-up, inline arrays, inline properties                                             |
+| `public/scenes/sample-block.scene.json`   | feet, Z-up (Revit native), `.bin` buffer, instancing, multi-part elements, lazy properties |
 
-## Docs in repo
+## Commands
 
-- `docs/schema.sql` — SQLite domain DDL
-- `docs/scene.schema.example.json` — scene JSON shape
-- Architecture plan + MCP mapping (project store): `docs/architecture-plan.md`, `docs/revit-mcp-mapping.md`
-- `server/ingest/` — adapter stubs: proposed `revit-mcp-server` JSON → SQLite upsert (no Three.js)
-- `fixtures/revit-extract/` — sample extract bundle; `npm run ingest-fixture`
+| Command                                    | Description                                          |
+| ------------------------------------------ | ---------------------------------------------------- |
+| `npm run dev`                              | Vite dev server on port **4731**                     |
+| `npm run build`                            | Typecheck + production build                         |
+| `npm test`                                 | Vitest: validation, v1 adapter, units, scene builder |
+| `npm run lint`                             | Oxlint                                               |
+| `npm run generate-sample`                  | Regenerate `public/scenes/sample-block.*`            |
+| `npm run convert-v1 -- <in.json> [out]`    | Convert a legacy v1 scene document to v2             |
 
 ## Module layout
 
 ```text
-server/db/      domain SQLite (no Three.js)
-server/scene/   SQL → scene JSON transform (no Three.js)
-src/engine/     Three.js (scene JSON only)
+src/data/     contract types (sceneV2, legacy sceneV1), validation + buffer decoding, v1 adapter, loaders
+src/engine/   Three.js only: units/axis root transform, instanced scene builder, picking + overlay
+              highlight, bbox-fitted environment, render-on-demand loop
+src/ui/       React: scene source, loader hook, canvas host, properties panel (Suspense + use())
+scripts/      sample generator, v1 → v2 converter
 ```
 
-## Notes
+## Engine notes
 
-- View-only — no write-back
-- No Revit plugin in this repo; export contract aligns with `revit-mcp-server` family/parameter tools
-- UI labels are bilingual RU/EN where useful
+- One draw call per `(geometry, material)` pair. Pairs shared by several elements become an `InstancedMesh`, and clicks map `instanceId` back to the element.
+- Frames are rendered only when the camera, scene, selection or size changes.
+- The camera, controls, shadows, fog and grid are fitted to the model's bounding box.
+- Selection is drawn as an overlay, so shared materials are never modified.
+- `gltf` geometry is loaded with `GLTFLoader`, which is code-split and fetched only when a scene uses it.
+- UI labels are bilingual (RU/EN) where useful. The viewer is view-only, with no write-back.

@@ -107,6 +107,60 @@ button {
   color: var(--muted);
 }
 
+.pill-warn {
+  cursor: pointer;
+  list-style: none;
+  border-color: rgba(155, 110, 30, 0.4);
+  background: #fbf1dc;
+  color: #6d4c12;
+}
+
+.pill-warn::-webkit-details-marker {
+  display: none;
+}
+
+.warnings {
+  position: relative;
+}
+
+.warnings-list {
+  position: absolute;
+  top: calc(100% + 0.4rem);
+  right: 0;
+  width: min(460px, 80vw);
+  max-height: 50vh;
+  overflow: auto;
+  margin: 0;
+  padding: 0.6rem 0.8rem 0.6rem 1.6rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--panel-strong);
+  box-shadow: var(--shadow);
+  font-size: 0.8rem;
+  line-height: 1.45;
+  z-index: 5;
+}
+
+.select {
+  font: inherit;
+  font-size: 0.85rem;
+  padding: 0.4rem 0.7rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: white;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.select:focus-visible,
+.btn:focus-visible,
+.btn-ghost:focus-visible,
+.icon-btn:focus-visible,
+.pill-warn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
 .stage {
   position: relative;
   min-height: 0;
@@ -288,6 +342,15 @@ button {
 
 .props-error {
   color: var(--danger);
+}
+
+.props-body .props-muted,
+.props-body .props-error {
+  margin: 0.85rem 0;
+}
+
+.props-gap {
+  margin-top: 0.7rem;
 }
 
 .meta-grid {

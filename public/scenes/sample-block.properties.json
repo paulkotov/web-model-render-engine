@@ -1,0 +1,3994 @@
+{
+  "blk-slab-lvl-1": {
+    "elementId": "blk-slab-lvl-1",
+    "familyName": "Floor",
+    "familyTypeName": "Generic 12\"",
+    "revitUniqueId": "9f1c2a7e-0004baf0-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 1",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Area",
+        "scope": "instance",
+        "valueText": "4096",
+        "valueNumber": 4096,
+        "unit": "ft²",
+        "storageType": "Double"
+      },
+      {
+        "name": "Thickness",
+        "scope": "type",
+        "valueText": "1",
+        "valueNumber": 1,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-slab-lvl-2": {
+    "elementId": "blk-slab-lvl-2",
+    "familyName": "Floor",
+    "familyTypeName": "Generic 12\"",
+    "revitUniqueId": "9f1c2a7e-0004baf1-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 2",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Area",
+        "scope": "instance",
+        "valueText": "4096",
+        "valueNumber": 4096,
+        "unit": "ft²",
+        "storageType": "Double"
+      },
+      {
+        "name": "Thickness",
+        "scope": "type",
+        "valueText": "1",
+        "valueNumber": 1,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-slab-lvl-3": {
+    "elementId": "blk-slab-lvl-3",
+    "familyName": "Floor",
+    "familyTypeName": "Generic 12\"",
+    "revitUniqueId": "9f1c2a7e-0004baf2-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 3",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Area",
+        "scope": "instance",
+        "valueText": "4096",
+        "valueNumber": 4096,
+        "unit": "ft²",
+        "storageType": "Double"
+      },
+      {
+        "name": "Thickness",
+        "scope": "type",
+        "valueText": "1",
+        "valueNumber": 1,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-slab-lvl-roof": {
+    "elementId": "blk-slab-lvl-roof",
+    "familyName": "Floor",
+    "familyTypeName": "Generic 12\"",
+    "revitUniqueId": "9f1c2a7e-0004baf3-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Roof",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Area",
+        "scope": "instance",
+        "valueText": "4096",
+        "valueNumber": 4096,
+        "unit": "ft²",
+        "storageType": "Double"
+      },
+      {
+        "name": "Thickness",
+        "scope": "type",
+        "valueText": "1",
+        "valueNumber": 1,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-core": {
+    "elementId": "blk-core",
+    "familyName": "Basic Wall",
+    "familyTypeName": "Core Shaft 12\"",
+    "revitUniqueId": "9f1c2a7e-0004baf4-sample",
+    "parameters": [
+      {
+        "name": "Base Constraint",
+        "scope": "instance",
+        "valueText": "Level 1",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Unconnected Height",
+        "scope": "instance",
+        "valueText": "35",
+        "valueNumber": 35,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-col-lvl-1-0-0": {
+    "elementId": "blk-col-lvl-1-0-0",
+    "familyName": "Concrete-Square-Column",
+    "familyTypeName": "18 x 18",
+    "revitUniqueId": "9f1c2a7e-0004baf5-sample",
+    "parameters": [
+      {
+        "name": "Base Level",
+        "scope": "instance",
+        "valueText": "Level 1",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Mark",
+        "scope": "instance",
+        "valueText": "C-1A",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "b",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "h",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-col-lvl-1-0-20": {
+    "elementId": "blk-col-lvl-1-0-20",
+    "familyName": "Concrete-Square-Column",
+    "familyTypeName": "18 x 18",
+    "revitUniqueId": "9f1c2a7e-0004baf6-sample",
+    "parameters": [
+      {
+        "name": "Base Level",
+        "scope": "instance",
+        "valueText": "Level 1",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Mark",
+        "scope": "instance",
+        "valueText": "C-1B",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "b",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "h",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-col-lvl-1-0-40": {
+    "elementId": "blk-col-lvl-1-0-40",
+    "familyName": "Concrete-Square-Column",
+    "familyTypeName": "18 x 18",
+    "revitUniqueId": "9f1c2a7e-0004baf7-sample",
+    "parameters": [
+      {
+        "name": "Base Level",
+        "scope": "instance",
+        "valueText": "Level 1",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Mark",
+        "scope": "instance",
+        "valueText": "C-1C",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "b",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "h",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-col-lvl-1-20-0": {
+    "elementId": "blk-col-lvl-1-20-0",
+    "familyName": "Concrete-Square-Column",
+    "familyTypeName": "18 x 18",
+    "revitUniqueId": "9f1c2a7e-0004baf8-sample",
+    "parameters": [
+      {
+        "name": "Base Level",
+        "scope": "instance",
+        "valueText": "Level 1",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Mark",
+        "scope": "instance",
+        "valueText": "C-2A",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "b",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "h",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-col-lvl-1-20-20": {
+    "elementId": "blk-col-lvl-1-20-20",
+    "familyName": "Concrete-Square-Column",
+    "familyTypeName": "18 x 18",
+    "revitUniqueId": "9f1c2a7e-0004baf9-sample",
+    "parameters": [
+      {
+        "name": "Base Level",
+        "scope": "instance",
+        "valueText": "Level 1",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Mark",
+        "scope": "instance",
+        "valueText": "C-2B",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "b",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "h",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-col-lvl-1-20-40": {
+    "elementId": "blk-col-lvl-1-20-40",
+    "familyName": "Concrete-Square-Column",
+    "familyTypeName": "18 x 18",
+    "revitUniqueId": "9f1c2a7e-0004bafa-sample",
+    "parameters": [
+      {
+        "name": "Base Level",
+        "scope": "instance",
+        "valueText": "Level 1",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Mark",
+        "scope": "instance",
+        "valueText": "C-2C",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "b",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "h",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-col-lvl-1-40-0": {
+    "elementId": "blk-col-lvl-1-40-0",
+    "familyName": "Concrete-Square-Column",
+    "familyTypeName": "18 x 18",
+    "revitUniqueId": "9f1c2a7e-0004bafb-sample",
+    "parameters": [
+      {
+        "name": "Base Level",
+        "scope": "instance",
+        "valueText": "Level 1",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Mark",
+        "scope": "instance",
+        "valueText": "C-3A",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "b",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "h",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-col-lvl-1-40-20": {
+    "elementId": "blk-col-lvl-1-40-20",
+    "familyName": "Concrete-Square-Column",
+    "familyTypeName": "18 x 18",
+    "revitUniqueId": "9f1c2a7e-0004bafc-sample",
+    "parameters": [
+      {
+        "name": "Base Level",
+        "scope": "instance",
+        "valueText": "Level 1",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Mark",
+        "scope": "instance",
+        "valueText": "C-3B",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "b",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "h",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-col-lvl-1-40-40": {
+    "elementId": "blk-col-lvl-1-40-40",
+    "familyName": "Concrete-Square-Column",
+    "familyTypeName": "18 x 18",
+    "revitUniqueId": "9f1c2a7e-0004bafd-sample",
+    "parameters": [
+      {
+        "name": "Base Level",
+        "scope": "instance",
+        "valueText": "Level 1",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Mark",
+        "scope": "instance",
+        "valueText": "C-3C",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "b",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "h",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-col-lvl-1-60-0": {
+    "elementId": "blk-col-lvl-1-60-0",
+    "familyName": "Concrete-Square-Column",
+    "familyTypeName": "18 x 18",
+    "revitUniqueId": "9f1c2a7e-0004bafe-sample",
+    "parameters": [
+      {
+        "name": "Base Level",
+        "scope": "instance",
+        "valueText": "Level 1",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Mark",
+        "scope": "instance",
+        "valueText": "C-4A",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "b",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "h",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-col-lvl-1-60-20": {
+    "elementId": "blk-col-lvl-1-60-20",
+    "familyName": "Concrete-Square-Column",
+    "familyTypeName": "18 x 18",
+    "revitUniqueId": "9f1c2a7e-0004baff-sample",
+    "parameters": [
+      {
+        "name": "Base Level",
+        "scope": "instance",
+        "valueText": "Level 1",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Mark",
+        "scope": "instance",
+        "valueText": "C-4B",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "b",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "h",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-col-lvl-1-60-40": {
+    "elementId": "blk-col-lvl-1-60-40",
+    "familyName": "Concrete-Square-Column",
+    "familyTypeName": "18 x 18",
+    "revitUniqueId": "9f1c2a7e-0004bb00-sample",
+    "parameters": [
+      {
+        "name": "Base Level",
+        "scope": "instance",
+        "valueText": "Level 1",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Mark",
+        "scope": "instance",
+        "valueText": "C-4C",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "b",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "h",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-1-S1": {
+    "elementId": "blk-cw-lvl-1-S1",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb01-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 1",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "S",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-1-S2": {
+    "elementId": "blk-cw-lvl-1-S2",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb02-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 1",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "S",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-1-S3": {
+    "elementId": "blk-cw-lvl-1-S3",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb03-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 1",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "S",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-1-S4": {
+    "elementId": "blk-cw-lvl-1-S4",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb04-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 1",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "S",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-1-S5": {
+    "elementId": "blk-cw-lvl-1-S5",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb05-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 1",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "S",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-1-S6": {
+    "elementId": "blk-cw-lvl-1-S6",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb06-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 1",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "S",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-1-N1": {
+    "elementId": "blk-cw-lvl-1-N1",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb07-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 1",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "N",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-1-N2": {
+    "elementId": "blk-cw-lvl-1-N2",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb08-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 1",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "N",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-1-N3": {
+    "elementId": "blk-cw-lvl-1-N3",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb09-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 1",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "N",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-1-N4": {
+    "elementId": "blk-cw-lvl-1-N4",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb0a-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 1",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "N",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-1-N5": {
+    "elementId": "blk-cw-lvl-1-N5",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb0b-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 1",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "N",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-1-N6": {
+    "elementId": "blk-cw-lvl-1-N6",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb0c-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 1",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "N",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-1-E1": {
+    "elementId": "blk-cw-lvl-1-E1",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb0d-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 1",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "E",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-1-E2": {
+    "elementId": "blk-cw-lvl-1-E2",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb0e-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 1",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "E",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-1-E3": {
+    "elementId": "blk-cw-lvl-1-E3",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb0f-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 1",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "E",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-1-E4": {
+    "elementId": "blk-cw-lvl-1-E4",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb10-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 1",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "E",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-1-W1": {
+    "elementId": "blk-cw-lvl-1-W1",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb11-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 1",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "W",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-1-W2": {
+    "elementId": "blk-cw-lvl-1-W2",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb12-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 1",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "W",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-1-W3": {
+    "elementId": "blk-cw-lvl-1-W3",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb13-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 1",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "W",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-1-W4": {
+    "elementId": "blk-cw-lvl-1-W4",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb14-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 1",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "W",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-col-lvl-2-0-0": {
+    "elementId": "blk-col-lvl-2-0-0",
+    "familyName": "Concrete-Square-Column",
+    "familyTypeName": "18 x 18",
+    "revitUniqueId": "9f1c2a7e-0004bb15-sample",
+    "parameters": [
+      {
+        "name": "Base Level",
+        "scope": "instance",
+        "valueText": "Level 2",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Mark",
+        "scope": "instance",
+        "valueText": "C-1A",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "b",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "h",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-col-lvl-2-0-20": {
+    "elementId": "blk-col-lvl-2-0-20",
+    "familyName": "Concrete-Square-Column",
+    "familyTypeName": "18 x 18",
+    "revitUniqueId": "9f1c2a7e-0004bb16-sample",
+    "parameters": [
+      {
+        "name": "Base Level",
+        "scope": "instance",
+        "valueText": "Level 2",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Mark",
+        "scope": "instance",
+        "valueText": "C-1B",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "b",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "h",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-col-lvl-2-0-40": {
+    "elementId": "blk-col-lvl-2-0-40",
+    "familyName": "Concrete-Square-Column",
+    "familyTypeName": "18 x 18",
+    "revitUniqueId": "9f1c2a7e-0004bb17-sample",
+    "parameters": [
+      {
+        "name": "Base Level",
+        "scope": "instance",
+        "valueText": "Level 2",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Mark",
+        "scope": "instance",
+        "valueText": "C-1C",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "b",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "h",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-col-lvl-2-20-0": {
+    "elementId": "blk-col-lvl-2-20-0",
+    "familyName": "Concrete-Square-Column",
+    "familyTypeName": "18 x 18",
+    "revitUniqueId": "9f1c2a7e-0004bb18-sample",
+    "parameters": [
+      {
+        "name": "Base Level",
+        "scope": "instance",
+        "valueText": "Level 2",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Mark",
+        "scope": "instance",
+        "valueText": "C-2A",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "b",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "h",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-col-lvl-2-20-20": {
+    "elementId": "blk-col-lvl-2-20-20",
+    "familyName": "Concrete-Square-Column",
+    "familyTypeName": "18 x 18",
+    "revitUniqueId": "9f1c2a7e-0004bb19-sample",
+    "parameters": [
+      {
+        "name": "Base Level",
+        "scope": "instance",
+        "valueText": "Level 2",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Mark",
+        "scope": "instance",
+        "valueText": "C-2B",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "b",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "h",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-col-lvl-2-20-40": {
+    "elementId": "blk-col-lvl-2-20-40",
+    "familyName": "Concrete-Square-Column",
+    "familyTypeName": "18 x 18",
+    "revitUniqueId": "9f1c2a7e-0004bb1a-sample",
+    "parameters": [
+      {
+        "name": "Base Level",
+        "scope": "instance",
+        "valueText": "Level 2",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Mark",
+        "scope": "instance",
+        "valueText": "C-2C",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "b",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "h",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-col-lvl-2-40-0": {
+    "elementId": "blk-col-lvl-2-40-0",
+    "familyName": "Concrete-Square-Column",
+    "familyTypeName": "18 x 18",
+    "revitUniqueId": "9f1c2a7e-0004bb1b-sample",
+    "parameters": [
+      {
+        "name": "Base Level",
+        "scope": "instance",
+        "valueText": "Level 2",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Mark",
+        "scope": "instance",
+        "valueText": "C-3A",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "b",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "h",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-col-lvl-2-40-20": {
+    "elementId": "blk-col-lvl-2-40-20",
+    "familyName": "Concrete-Square-Column",
+    "familyTypeName": "18 x 18",
+    "revitUniqueId": "9f1c2a7e-0004bb1c-sample",
+    "parameters": [
+      {
+        "name": "Base Level",
+        "scope": "instance",
+        "valueText": "Level 2",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Mark",
+        "scope": "instance",
+        "valueText": "C-3B",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "b",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "h",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-col-lvl-2-40-40": {
+    "elementId": "blk-col-lvl-2-40-40",
+    "familyName": "Concrete-Square-Column",
+    "familyTypeName": "18 x 18",
+    "revitUniqueId": "9f1c2a7e-0004bb1d-sample",
+    "parameters": [
+      {
+        "name": "Base Level",
+        "scope": "instance",
+        "valueText": "Level 2",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Mark",
+        "scope": "instance",
+        "valueText": "C-3C",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "b",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "h",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-col-lvl-2-60-0": {
+    "elementId": "blk-col-lvl-2-60-0",
+    "familyName": "Concrete-Square-Column",
+    "familyTypeName": "18 x 18",
+    "revitUniqueId": "9f1c2a7e-0004bb1e-sample",
+    "parameters": [
+      {
+        "name": "Base Level",
+        "scope": "instance",
+        "valueText": "Level 2",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Mark",
+        "scope": "instance",
+        "valueText": "C-4A",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "b",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "h",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-col-lvl-2-60-20": {
+    "elementId": "blk-col-lvl-2-60-20",
+    "familyName": "Concrete-Square-Column",
+    "familyTypeName": "18 x 18",
+    "revitUniqueId": "9f1c2a7e-0004bb1f-sample",
+    "parameters": [
+      {
+        "name": "Base Level",
+        "scope": "instance",
+        "valueText": "Level 2",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Mark",
+        "scope": "instance",
+        "valueText": "C-4B",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "b",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "h",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-col-lvl-2-60-40": {
+    "elementId": "blk-col-lvl-2-60-40",
+    "familyName": "Concrete-Square-Column",
+    "familyTypeName": "18 x 18",
+    "revitUniqueId": "9f1c2a7e-0004bb20-sample",
+    "parameters": [
+      {
+        "name": "Base Level",
+        "scope": "instance",
+        "valueText": "Level 2",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Mark",
+        "scope": "instance",
+        "valueText": "C-4C",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "b",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "h",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-2-S1": {
+    "elementId": "blk-cw-lvl-2-S1",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb21-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 2",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "S",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-2-S2": {
+    "elementId": "blk-cw-lvl-2-S2",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb22-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 2",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "S",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-2-S3": {
+    "elementId": "blk-cw-lvl-2-S3",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb23-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 2",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "S",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-2-S4": {
+    "elementId": "blk-cw-lvl-2-S4",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb24-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 2",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "S",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-2-S5": {
+    "elementId": "blk-cw-lvl-2-S5",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb25-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 2",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "S",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-2-S6": {
+    "elementId": "blk-cw-lvl-2-S6",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb26-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 2",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "S",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-2-N1": {
+    "elementId": "blk-cw-lvl-2-N1",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb27-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 2",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "N",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-2-N2": {
+    "elementId": "blk-cw-lvl-2-N2",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb28-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 2",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "N",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-2-N3": {
+    "elementId": "blk-cw-lvl-2-N3",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb29-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 2",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "N",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-2-N4": {
+    "elementId": "blk-cw-lvl-2-N4",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb2a-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 2",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "N",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-2-N5": {
+    "elementId": "blk-cw-lvl-2-N5",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb2b-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 2",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "N",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-2-N6": {
+    "elementId": "blk-cw-lvl-2-N6",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb2c-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 2",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "N",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-2-E1": {
+    "elementId": "blk-cw-lvl-2-E1",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb2d-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 2",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "E",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-2-E2": {
+    "elementId": "blk-cw-lvl-2-E2",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb2e-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 2",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "E",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-2-E3": {
+    "elementId": "blk-cw-lvl-2-E3",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb2f-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 2",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "E",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-2-E4": {
+    "elementId": "blk-cw-lvl-2-E4",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb30-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 2",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "E",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-2-W1": {
+    "elementId": "blk-cw-lvl-2-W1",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb31-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 2",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "W",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-2-W2": {
+    "elementId": "blk-cw-lvl-2-W2",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb32-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 2",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "W",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-2-W3": {
+    "elementId": "blk-cw-lvl-2-W3",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb33-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 2",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "W",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-2-W4": {
+    "elementId": "blk-cw-lvl-2-W4",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb34-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 2",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "W",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-col-lvl-3-0-0": {
+    "elementId": "blk-col-lvl-3-0-0",
+    "familyName": "Concrete-Square-Column",
+    "familyTypeName": "18 x 18",
+    "revitUniqueId": "9f1c2a7e-0004bb35-sample",
+    "parameters": [
+      {
+        "name": "Base Level",
+        "scope": "instance",
+        "valueText": "Level 3",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Mark",
+        "scope": "instance",
+        "valueText": "C-1A",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "b",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "h",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-col-lvl-3-0-20": {
+    "elementId": "blk-col-lvl-3-0-20",
+    "familyName": "Concrete-Square-Column",
+    "familyTypeName": "18 x 18",
+    "revitUniqueId": "9f1c2a7e-0004bb36-sample",
+    "parameters": [
+      {
+        "name": "Base Level",
+        "scope": "instance",
+        "valueText": "Level 3",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Mark",
+        "scope": "instance",
+        "valueText": "C-1B",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "b",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "h",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-col-lvl-3-0-40": {
+    "elementId": "blk-col-lvl-3-0-40",
+    "familyName": "Concrete-Square-Column",
+    "familyTypeName": "18 x 18",
+    "revitUniqueId": "9f1c2a7e-0004bb37-sample",
+    "parameters": [
+      {
+        "name": "Base Level",
+        "scope": "instance",
+        "valueText": "Level 3",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Mark",
+        "scope": "instance",
+        "valueText": "C-1C",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "b",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "h",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-col-lvl-3-20-0": {
+    "elementId": "blk-col-lvl-3-20-0",
+    "familyName": "Concrete-Square-Column",
+    "familyTypeName": "18 x 18",
+    "revitUniqueId": "9f1c2a7e-0004bb38-sample",
+    "parameters": [
+      {
+        "name": "Base Level",
+        "scope": "instance",
+        "valueText": "Level 3",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Mark",
+        "scope": "instance",
+        "valueText": "C-2A",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "b",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "h",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-col-lvl-3-20-20": {
+    "elementId": "blk-col-lvl-3-20-20",
+    "familyName": "Concrete-Square-Column",
+    "familyTypeName": "18 x 18",
+    "revitUniqueId": "9f1c2a7e-0004bb39-sample",
+    "parameters": [
+      {
+        "name": "Base Level",
+        "scope": "instance",
+        "valueText": "Level 3",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Mark",
+        "scope": "instance",
+        "valueText": "C-2B",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "b",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "h",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-col-lvl-3-20-40": {
+    "elementId": "blk-col-lvl-3-20-40",
+    "familyName": "Concrete-Square-Column",
+    "familyTypeName": "18 x 18",
+    "revitUniqueId": "9f1c2a7e-0004bb3a-sample",
+    "parameters": [
+      {
+        "name": "Base Level",
+        "scope": "instance",
+        "valueText": "Level 3",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Mark",
+        "scope": "instance",
+        "valueText": "C-2C",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "b",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "h",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-col-lvl-3-40-0": {
+    "elementId": "blk-col-lvl-3-40-0",
+    "familyName": "Concrete-Square-Column",
+    "familyTypeName": "18 x 18",
+    "revitUniqueId": "9f1c2a7e-0004bb3b-sample",
+    "parameters": [
+      {
+        "name": "Base Level",
+        "scope": "instance",
+        "valueText": "Level 3",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Mark",
+        "scope": "instance",
+        "valueText": "C-3A",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "b",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "h",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-col-lvl-3-40-20": {
+    "elementId": "blk-col-lvl-3-40-20",
+    "familyName": "Concrete-Square-Column",
+    "familyTypeName": "18 x 18",
+    "revitUniqueId": "9f1c2a7e-0004bb3c-sample",
+    "parameters": [
+      {
+        "name": "Base Level",
+        "scope": "instance",
+        "valueText": "Level 3",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Mark",
+        "scope": "instance",
+        "valueText": "C-3B",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "b",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "h",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-col-lvl-3-40-40": {
+    "elementId": "blk-col-lvl-3-40-40",
+    "familyName": "Concrete-Square-Column",
+    "familyTypeName": "18 x 18",
+    "revitUniqueId": "9f1c2a7e-0004bb3d-sample",
+    "parameters": [
+      {
+        "name": "Base Level",
+        "scope": "instance",
+        "valueText": "Level 3",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Mark",
+        "scope": "instance",
+        "valueText": "C-3C",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "b",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "h",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-col-lvl-3-60-0": {
+    "elementId": "blk-col-lvl-3-60-0",
+    "familyName": "Concrete-Square-Column",
+    "familyTypeName": "18 x 18",
+    "revitUniqueId": "9f1c2a7e-0004bb3e-sample",
+    "parameters": [
+      {
+        "name": "Base Level",
+        "scope": "instance",
+        "valueText": "Level 3",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Mark",
+        "scope": "instance",
+        "valueText": "C-4A",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "b",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "h",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-col-lvl-3-60-20": {
+    "elementId": "blk-col-lvl-3-60-20",
+    "familyName": "Concrete-Square-Column",
+    "familyTypeName": "18 x 18",
+    "revitUniqueId": "9f1c2a7e-0004bb3f-sample",
+    "parameters": [
+      {
+        "name": "Base Level",
+        "scope": "instance",
+        "valueText": "Level 3",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Mark",
+        "scope": "instance",
+        "valueText": "C-4B",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "b",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "h",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-col-lvl-3-60-40": {
+    "elementId": "blk-col-lvl-3-60-40",
+    "familyName": "Concrete-Square-Column",
+    "familyTypeName": "18 x 18",
+    "revitUniqueId": "9f1c2a7e-0004bb40-sample",
+    "parameters": [
+      {
+        "name": "Base Level",
+        "scope": "instance",
+        "valueText": "Level 3",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Mark",
+        "scope": "instance",
+        "valueText": "C-4C",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "b",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "h",
+        "scope": "type",
+        "valueText": "1.5",
+        "valueNumber": 1.5,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-3-S1": {
+    "elementId": "blk-cw-lvl-3-S1",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb41-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 3",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "S",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-3-S2": {
+    "elementId": "blk-cw-lvl-3-S2",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb42-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 3",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "S",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-3-S3": {
+    "elementId": "blk-cw-lvl-3-S3",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb43-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 3",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "S",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-3-S4": {
+    "elementId": "blk-cw-lvl-3-S4",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb44-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 3",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "S",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-3-S5": {
+    "elementId": "blk-cw-lvl-3-S5",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb45-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 3",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "S",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-3-S6": {
+    "elementId": "blk-cw-lvl-3-S6",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb46-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 3",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "S",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-3-N1": {
+    "elementId": "blk-cw-lvl-3-N1",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb47-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 3",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "N",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-3-N2": {
+    "elementId": "blk-cw-lvl-3-N2",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb48-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 3",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "N",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-3-N3": {
+    "elementId": "blk-cw-lvl-3-N3",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb49-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 3",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "N",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-3-N4": {
+    "elementId": "blk-cw-lvl-3-N4",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb4a-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 3",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "N",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-3-N5": {
+    "elementId": "blk-cw-lvl-3-N5",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb4b-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 3",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "N",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-3-N6": {
+    "elementId": "blk-cw-lvl-3-N6",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb4c-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 3",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "N",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-3-E1": {
+    "elementId": "blk-cw-lvl-3-E1",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb4d-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 3",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "E",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-3-E2": {
+    "elementId": "blk-cw-lvl-3-E2",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb4e-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 3",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "E",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-3-E3": {
+    "elementId": "blk-cw-lvl-3-E3",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb4f-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 3",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "E",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-3-E4": {
+    "elementId": "blk-cw-lvl-3-E4",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb50-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 3",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "E",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-3-W1": {
+    "elementId": "blk-cw-lvl-3-W1",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb51-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 3",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "W",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-3-W2": {
+    "elementId": "blk-cw-lvl-3-W2",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb52-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 3",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "W",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-3-W3": {
+    "elementId": "blk-cw-lvl-3-W3",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb53-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 3",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "W",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  },
+  "blk-cw-lvl-3-W4": {
+    "elementId": "blk-cw-lvl-3-W4",
+    "familyName": "System Panel",
+    "familyTypeName": "Glazed 10'",
+    "revitUniqueId": "9f1c2a7e-0004bb54-sample",
+    "parameters": [
+      {
+        "name": "Level",
+        "scope": "instance",
+        "valueText": "Level 3",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Facade",
+        "scope": "instance",
+        "valueText": "W",
+        "valueNumber": null,
+        "unit": null,
+        "storageType": "String"
+      },
+      {
+        "name": "Width",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      },
+      {
+        "name": "Height",
+        "scope": "type",
+        "valueText": "10",
+        "valueNumber": 10,
+        "unit": "ft",
+        "storageType": "Double"
+      }
+    ]
+  }
+}
