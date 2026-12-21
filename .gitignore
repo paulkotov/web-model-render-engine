@@ -26,3 +26,4 @@ dist-ssr
 # Local SQLite store
 data/*.sqlite
 data/*.sqlite-*
+data

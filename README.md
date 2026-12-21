@@ -63,4 +63,4 @@ scripts/      fixture generator (dev/test data only)
 - The camera, controls, shadows, fog and grid are fitted to the model's bounding box.
 - Selection is drawn as an overlay, so shared materials are never modified.
 - `gltf` geometry is loaded with `GLTFLoader`, which is code-split and fetched only when a scene uses it.
-- UI labels are bilingual (RU/EN) where useful. The viewer is view-only, with no write-back.
+- UI labels are mostly Russian. A few are bilingual RU/EN (for example the properties header and the retry button), and the control hint is English only. The viewer is view-only, with no write-back.
