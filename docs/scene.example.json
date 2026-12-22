@@ -1,0 +1,54 @@
+{
+  "format": "web-model-renderer/scene",
+  "version": 2,
+  "project": {
+    "id": "tower",
+    "name": "Tower",
+    "source": "Tower.rvt",
+    "exportedAt": "2026-10-31T12:00:00Z"
+  },
+  "coordinateSystem": { "units": "feet", "upAxis": "z" },
+  "geometries": [
+    {
+      "id": "g-wall-1",
+      "kind": "mesh",
+      "positions": [0, 0, 0, 40, 0, 0, 40, 0, 10, 0, 0, 10],
+      "indices": [0, 1, 2, 0, 2, 3]
+    },
+    { "id": "g-door-0915", "kind": "box", "size": [3, 0.2, 7] }
+  ],
+  "materials": [
+    { "id": "m-gypsum", "name": "Gypsum Wall Board", "color": "#d9d4c7", "doubleSided": true },
+    { "id": "m-door", "name": "Door - Wood", "color": "#7a5230" }
+  ],
+  "elements": [
+    {
+      "id": "uid-wall-1",
+      "name": "Basic Wall",
+      "categoryId": "OST_Walls",
+      "parts": [{ "geometryId": "g-wall-1", "materialId": "m-gypsum" }],
+      "propertyRef": "uid-wall-1"
+    },
+    {
+      "id": "uid-door-1",
+      "name": "Single-Flush",
+      "categoryId": "OST_Doors",
+      "familyTypeId": "ft-0915",
+      "matrix": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 12, -0.5, 3.5, 1],
+      "parts": [{ "geometryId": "g-door-0915", "materialId": "m-door" }]
+    }
+  ],
+  "familyTypes": [
+    { "id": "ft-0915", "familyName": "Single-Flush", "typeName": "36\" x 84\"", "categoryId": "OST_Doors" }
+  ],
+  "properties": {
+    "uid-wall-1": {
+      "elementId": "uid-wall-1",
+      "familyName": "Basic Wall",
+      "familyTypeName": "Generic - 8\"",
+      "parameters": [
+        { "name": "Length", "scope": "instance", "valueText": "40", "valueNumber": 40, "unit": "ft", "storageType": "Double" }
+      ]
+    }
+  }
+}
