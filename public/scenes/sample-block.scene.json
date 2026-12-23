@@ -1,0 +1,3993 @@
+{
+  "format": "web-model-renderer/scene",
+  "version": 2,
+  "project": {
+    "id": "sample-block",
+    "name": "Sample Block",
+    "source": "SampleBlock.rvt",
+    "exportedAt": "2026-10-31T12:00:00Z"
+  },
+  "coordinateSystem": {
+    "units": "feet",
+    "upAxis": "z"
+  },
+  "buffers": [
+    {
+      "id": "bin0",
+      "uri": "sample-block.bin",
+      "byteLength": 3240
+    }
+  ],
+  "geometries": [
+    {
+      "id": "g-slab-lvl-1",
+      "kind": "mesh",
+      "positions": {
+        "buffer": "bin0",
+        "byteOffset": 0,
+        "count": 72,
+        "componentType": "float32"
+      },
+      "normals": {
+        "buffer": "bin0",
+        "byteOffset": 288,
+        "count": 72,
+        "componentType": "float32"
+      },
+      "indices": {
+        "buffer": "bin0",
+        "byteOffset": 576,
+        "count": 36,
+        "componentType": "uint16"
+      },
+      "bbox": {
+        "min": [
+          -2,
+          -2,
+          -1
+        ],
+        "max": [
+          62,
+          42,
+          0
+        ]
+      }
+    },
+    {
+      "id": "g-slab-lvl-2",
+      "kind": "mesh",
+      "positions": {
+        "buffer": "bin0",
+        "byteOffset": 648,
+        "count": 72,
+        "componentType": "float32"
+      },
+      "normals": {
+        "buffer": "bin0",
+        "byteOffset": 936,
+        "count": 72,
+        "componentType": "float32"
+      },
+      "indices": {
+        "buffer": "bin0",
+        "byteOffset": 1224,
+        "count": 36,
+        "componentType": "uint16"
+      },
+      "bbox": {
+        "min": [
+          -2,
+          -2,
+          11
+        ],
+        "max": [
+          62,
+          42,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g-slab-lvl-3",
+      "kind": "mesh",
+      "positions": {
+        "buffer": "bin0",
+        "byteOffset": 1296,
+        "count": 72,
+        "componentType": "float32"
+      },
+      "normals": {
+        "buffer": "bin0",
+        "byteOffset": 1584,
+        "count": 72,
+        "componentType": "float32"
+      },
+      "indices": {
+        "buffer": "bin0",
+        "byteOffset": 1872,
+        "count": 36,
+        "componentType": "uint16"
+      },
+      "bbox": {
+        "min": [
+          -2,
+          -2,
+          23
+        ],
+        "max": [
+          62,
+          42,
+          24
+        ]
+      }
+    },
+    {
+      "id": "g-slab-lvl-roof",
+      "kind": "mesh",
+      "positions": {
+        "buffer": "bin0",
+        "byteOffset": 1944,
+        "count": 72,
+        "componentType": "float32"
+      },
+      "normals": {
+        "buffer": "bin0",
+        "byteOffset": 2232,
+        "count": 72,
+        "componentType": "float32"
+      },
+      "indices": {
+        "buffer": "bin0",
+        "byteOffset": 2520,
+        "count": 36,
+        "componentType": "uint16"
+      },
+      "bbox": {
+        "min": [
+          -2,
+          -2,
+          35
+        ],
+        "max": [
+          62,
+          42,
+          36
+        ]
+      }
+    },
+    {
+      "id": "g-core",
+      "kind": "mesh",
+      "positions": {
+        "buffer": "bin0",
+        "byteOffset": 2592,
+        "count": 72,
+        "componentType": "float32"
+      },
+      "normals": {
+        "buffer": "bin0",
+        "byteOffset": 2880,
+        "count": 72,
+        "componentType": "float32"
+      },
+      "indices": {
+        "buffer": "bin0",
+        "byteOffset": 3168,
+        "count": 36,
+        "componentType": "uint16"
+      },
+      "bbox": {
+        "min": [
+          24,
+          14,
+          0
+        ],
+        "max": [
+          36,
+          26,
+          35
+        ]
+      }
+    },
+    {
+      "id": "g-column",
+      "kind": "box",
+      "size": [
+        1.5,
+        1.5,
+        11
+      ]
+    },
+    {
+      "id": "g-pane",
+      "kind": "box",
+      "size": [
+        9.6,
+        0.2,
+        10
+      ]
+    },
+    {
+      "id": "g-sill",
+      "kind": "mesh",
+      "positions": [
+        5,
+        -0.3,
+        -5.5,
+        5,
+        0.3,
+        -5.5,
+        5,
+        0.3,
+        -5,
+        5,
+        -0.3,
+        -5,
+        -5,
+        0.3,
+        -5.5,
+        -5,
+        -0.3,
+        -5.5,
+        -5,
+        -0.3,
+        -5,
+        -5,
+        0.3,
+        -5,
+        5,
+        0.3,
+        -5.5,
+        -5,
+        0.3,
+        -5.5,
+        -5,
+        0.3,
+        -5,
+        5,
+        0.3,
+        -5,
+        -5,
+        -0.3,
+        -5.5,
+        5,
+        -0.3,
+        -5.5,
+        5,
+        -0.3,
+        -5,
+        -5,
+        -0.3,
+        -5,
+        -5,
+        -0.3,
+        -5,
+        5,
+        -0.3,
+        -5,
+        5,
+        0.3,
+        -5,
+        -5,
+        0.3,
+        -5,
+        -5,
+        0.3,
+        -5.5,
+        5,
+        0.3,
+        -5.5,
+        5,
+        -0.3,
+        -5.5,
+        -5,
+        -0.3,
+        -5.5
+      ],
+      "normals": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        -1
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        12,
+        14,
+        15,
+        16,
+        17,
+        18,
+        16,
+        18,
+        19,
+        20,
+        21,
+        22,
+        20,
+        22,
+        23
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "id": "m-concrete",
+      "name": "Concrete, Cast-in-Place",
+      "color": "#a7a39b",
+      "roughness": 0.9
+    },
+    {
+      "id": "m-core",
+      "name": "Concrete, Core",
+      "color": "#8d8a84",
+      "roughness": 0.85
+    },
+    {
+      "id": "m-column",
+      "name": "Concrete, Precast",
+      "color": "#6f7b80",
+      "roughness": 0.75
+    },
+    {
+      "id": "m-glass",
+      "name": "Glass, Clear Glazing",
+      "color": "#9ec9d6",
+      "opacity": 0.35,
+      "roughness": 0.05,
+      "metalness": 0.1,
+      "doubleSided": true
+    },
+    {
+      "id": "m-aluminum",
+      "name": "Aluminum, Anodized",
+      "color": "#c8ccce",
+      "roughness": 0.35,
+      "metalness": 0.6
+    }
+  ],
+  "elements": [
+    {
+      "id": "blk-slab-lvl-1",
+      "name": "Floor · Level 1",
+      "categoryId": "OST_Floors",
+      "levelId": "lvl-1",
+      "familyTypeId": "ft-slab",
+      "parts": [
+        {
+          "geometryId": "g-slab-lvl-1",
+          "materialId": "m-concrete"
+        }
+      ],
+      "elementId": 310000,
+      "propertyRef": "blk-slab-lvl-1"
+    },
+    {
+      "id": "blk-slab-lvl-2",
+      "name": "Floor · Level 2",
+      "categoryId": "OST_Floors",
+      "levelId": "lvl-2",
+      "familyTypeId": "ft-slab",
+      "parts": [
+        {
+          "geometryId": "g-slab-lvl-2",
+          "materialId": "m-concrete"
+        }
+      ],
+      "elementId": 310001,
+      "propertyRef": "blk-slab-lvl-2"
+    },
+    {
+      "id": "blk-slab-lvl-3",
+      "name": "Floor · Level 3",
+      "categoryId": "OST_Floors",
+      "levelId": "lvl-3",
+      "familyTypeId": "ft-slab",
+      "parts": [
+        {
+          "geometryId": "g-slab-lvl-3",
+          "materialId": "m-concrete"
+        }
+      ],
+      "elementId": 310002,
+      "propertyRef": "blk-slab-lvl-3"
+    },
+    {
+      "id": "blk-slab-lvl-roof",
+      "name": "Floor · Roof",
+      "categoryId": "OST_Floors",
+      "levelId": "lvl-roof",
+      "familyTypeId": "ft-slab",
+      "parts": [
+        {
+          "geometryId": "g-slab-lvl-roof",
+          "materialId": "m-concrete"
+        }
+      ],
+      "elementId": 310003,
+      "propertyRef": "blk-slab-lvl-roof"
+    },
+    {
+      "id": "blk-core",
+      "name": "Core shaft",
+      "categoryId": "OST_Walls",
+      "levelId": "lvl-1",
+      "familyTypeId": "ft-core",
+      "parts": [
+        {
+          "geometryId": "g-core",
+          "materialId": "m-core"
+        }
+      ],
+      "elementId": 310004,
+      "propertyRef": "blk-core"
+    },
+    {
+      "id": "blk-col-lvl-1-0-0",
+      "name": "Concrete column",
+      "categoryId": "OST_StructuralColumns",
+      "levelId": "lvl-1",
+      "familyTypeId": "ft-column",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        5.5,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-column",
+          "materialId": "m-column"
+        }
+      ],
+      "elementId": 310005,
+      "propertyRef": "blk-col-lvl-1-0-0"
+    },
+    {
+      "id": "blk-col-lvl-1-0-20",
+      "name": "Concrete column",
+      "categoryId": "OST_StructuralColumns",
+      "levelId": "lvl-1",
+      "familyTypeId": "ft-column",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        20,
+        5.5,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-column",
+          "materialId": "m-column"
+        }
+      ],
+      "elementId": 310006,
+      "propertyRef": "blk-col-lvl-1-0-20"
+    },
+    {
+      "id": "blk-col-lvl-1-0-40",
+      "name": "Concrete column",
+      "categoryId": "OST_StructuralColumns",
+      "levelId": "lvl-1",
+      "familyTypeId": "ft-column",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        40,
+        5.5,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-column",
+          "materialId": "m-column"
+        }
+      ],
+      "elementId": 310007,
+      "propertyRef": "blk-col-lvl-1-0-40"
+    },
+    {
+      "id": "blk-col-lvl-1-20-0",
+      "name": "Concrete column",
+      "categoryId": "OST_StructuralColumns",
+      "levelId": "lvl-1",
+      "familyTypeId": "ft-column",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        20,
+        0,
+        5.5,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-column",
+          "materialId": "m-column"
+        }
+      ],
+      "elementId": 310008,
+      "propertyRef": "blk-col-lvl-1-20-0"
+    },
+    {
+      "id": "blk-col-lvl-1-20-20",
+      "name": "Concrete column",
+      "categoryId": "OST_StructuralColumns",
+      "levelId": "lvl-1",
+      "familyTypeId": "ft-column",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        20,
+        20,
+        5.5,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-column",
+          "materialId": "m-column"
+        }
+      ],
+      "elementId": 310009,
+      "propertyRef": "blk-col-lvl-1-20-20"
+    },
+    {
+      "id": "blk-col-lvl-1-20-40",
+      "name": "Concrete column",
+      "categoryId": "OST_StructuralColumns",
+      "levelId": "lvl-1",
+      "familyTypeId": "ft-column",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        20,
+        40,
+        5.5,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-column",
+          "materialId": "m-column"
+        }
+      ],
+      "elementId": 310010,
+      "propertyRef": "blk-col-lvl-1-20-40"
+    },
+    {
+      "id": "blk-col-lvl-1-40-0",
+      "name": "Concrete column",
+      "categoryId": "OST_StructuralColumns",
+      "levelId": "lvl-1",
+      "familyTypeId": "ft-column",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        40,
+        0,
+        5.5,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-column",
+          "materialId": "m-column"
+        }
+      ],
+      "elementId": 310011,
+      "propertyRef": "blk-col-lvl-1-40-0"
+    },
+    {
+      "id": "blk-col-lvl-1-40-20",
+      "name": "Concrete column",
+      "categoryId": "OST_StructuralColumns",
+      "levelId": "lvl-1",
+      "familyTypeId": "ft-column",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        40,
+        20,
+        5.5,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-column",
+          "materialId": "m-column"
+        }
+      ],
+      "elementId": 310012,
+      "propertyRef": "blk-col-lvl-1-40-20"
+    },
+    {
+      "id": "blk-col-lvl-1-40-40",
+      "name": "Concrete column",
+      "categoryId": "OST_StructuralColumns",
+      "levelId": "lvl-1",
+      "familyTypeId": "ft-column",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        40,
+        40,
+        5.5,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-column",
+          "materialId": "m-column"
+        }
+      ],
+      "elementId": 310013,
+      "propertyRef": "blk-col-lvl-1-40-40"
+    },
+    {
+      "id": "blk-col-lvl-1-60-0",
+      "name": "Concrete column",
+      "categoryId": "OST_StructuralColumns",
+      "levelId": "lvl-1",
+      "familyTypeId": "ft-column",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        60,
+        0,
+        5.5,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-column",
+          "materialId": "m-column"
+        }
+      ],
+      "elementId": 310014,
+      "propertyRef": "blk-col-lvl-1-60-0"
+    },
+    {
+      "id": "blk-col-lvl-1-60-20",
+      "name": "Concrete column",
+      "categoryId": "OST_StructuralColumns",
+      "levelId": "lvl-1",
+      "familyTypeId": "ft-column",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        60,
+        20,
+        5.5,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-column",
+          "materialId": "m-column"
+        }
+      ],
+      "elementId": 310015,
+      "propertyRef": "blk-col-lvl-1-60-20"
+    },
+    {
+      "id": "blk-col-lvl-1-60-40",
+      "name": "Concrete column",
+      "categoryId": "OST_StructuralColumns",
+      "levelId": "lvl-1",
+      "familyTypeId": "ft-column",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        60,
+        40,
+        5.5,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-column",
+          "materialId": "m-column"
+        }
+      ],
+      "elementId": 310016,
+      "propertyRef": "blk-col-lvl-1-60-40"
+    },
+    {
+      "id": "blk-cw-lvl-1-S1",
+      "name": "Curtain panel S1",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-1",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        5,
+        -2.5,
+        6,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310017,
+      "propertyRef": "blk-cw-lvl-1-S1"
+    },
+    {
+      "id": "blk-cw-lvl-1-S2",
+      "name": "Curtain panel S2",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-1",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        15,
+        -2.5,
+        6,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310018,
+      "propertyRef": "blk-cw-lvl-1-S2"
+    },
+    {
+      "id": "blk-cw-lvl-1-S3",
+      "name": "Curtain panel S3",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-1",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        25,
+        -2.5,
+        6,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310019,
+      "propertyRef": "blk-cw-lvl-1-S3"
+    },
+    {
+      "id": "blk-cw-lvl-1-S4",
+      "name": "Curtain panel S4",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-1",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        35,
+        -2.5,
+        6,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310020,
+      "propertyRef": "blk-cw-lvl-1-S4"
+    },
+    {
+      "id": "blk-cw-lvl-1-S5",
+      "name": "Curtain panel S5",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-1",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        45,
+        -2.5,
+        6,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310021,
+      "propertyRef": "blk-cw-lvl-1-S5"
+    },
+    {
+      "id": "blk-cw-lvl-1-S6",
+      "name": "Curtain panel S6",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-1",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        55,
+        -2.5,
+        6,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310022,
+      "propertyRef": "blk-cw-lvl-1-S6"
+    },
+    {
+      "id": "blk-cw-lvl-1-N1",
+      "name": "Curtain panel N1",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-1",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        -1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        5,
+        42.5,
+        6,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310023,
+      "propertyRef": "blk-cw-lvl-1-N1"
+    },
+    {
+      "id": "blk-cw-lvl-1-N2",
+      "name": "Curtain panel N2",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-1",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        -1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        15,
+        42.5,
+        6,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310024,
+      "propertyRef": "blk-cw-lvl-1-N2"
+    },
+    {
+      "id": "blk-cw-lvl-1-N3",
+      "name": "Curtain panel N3",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-1",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        -1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        25,
+        42.5,
+        6,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310025,
+      "propertyRef": "blk-cw-lvl-1-N3"
+    },
+    {
+      "id": "blk-cw-lvl-1-N4",
+      "name": "Curtain panel N4",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-1",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        -1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        35,
+        42.5,
+        6,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310026,
+      "propertyRef": "blk-cw-lvl-1-N4"
+    },
+    {
+      "id": "blk-cw-lvl-1-N5",
+      "name": "Curtain panel N5",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-1",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        -1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        45,
+        42.5,
+        6,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310027,
+      "propertyRef": "blk-cw-lvl-1-N5"
+    },
+    {
+      "id": "blk-cw-lvl-1-N6",
+      "name": "Curtain panel N6",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-1",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        -1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        55,
+        42.5,
+        6,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310028,
+      "propertyRef": "blk-cw-lvl-1-N6"
+    },
+    {
+      "id": "blk-cw-lvl-1-E1",
+      "name": "Curtain panel E1",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-1",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        0,
+        1,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        62.5,
+        5,
+        6,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310029,
+      "propertyRef": "blk-cw-lvl-1-E1"
+    },
+    {
+      "id": "blk-cw-lvl-1-E2",
+      "name": "Curtain panel E2",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-1",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        0,
+        1,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        62.5,
+        15,
+        6,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310030,
+      "propertyRef": "blk-cw-lvl-1-E2"
+    },
+    {
+      "id": "blk-cw-lvl-1-E3",
+      "name": "Curtain panel E3",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-1",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        0,
+        1,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        62.5,
+        25,
+        6,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310031,
+      "propertyRef": "blk-cw-lvl-1-E3"
+    },
+    {
+      "id": "blk-cw-lvl-1-E4",
+      "name": "Curtain panel E4",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-1",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        0,
+        1,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        62.5,
+        35,
+        6,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310032,
+      "propertyRef": "blk-cw-lvl-1-E4"
+    },
+    {
+      "id": "blk-cw-lvl-1-W1",
+      "name": "Curtain panel W1",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-1",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        0,
+        -1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -2.5,
+        5,
+        6,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310033,
+      "propertyRef": "blk-cw-lvl-1-W1"
+    },
+    {
+      "id": "blk-cw-lvl-1-W2",
+      "name": "Curtain panel W2",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-1",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        0,
+        -1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -2.5,
+        15,
+        6,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310034,
+      "propertyRef": "blk-cw-lvl-1-W2"
+    },
+    {
+      "id": "blk-cw-lvl-1-W3",
+      "name": "Curtain panel W3",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-1",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        0,
+        -1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -2.5,
+        25,
+        6,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310035,
+      "propertyRef": "blk-cw-lvl-1-W3"
+    },
+    {
+      "id": "blk-cw-lvl-1-W4",
+      "name": "Curtain panel W4",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-1",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        0,
+        -1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -2.5,
+        35,
+        6,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310036,
+      "propertyRef": "blk-cw-lvl-1-W4"
+    },
+    {
+      "id": "blk-col-lvl-2-0-0",
+      "name": "Concrete column",
+      "categoryId": "OST_StructuralColumns",
+      "levelId": "lvl-2",
+      "familyTypeId": "ft-column",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        17.5,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-column",
+          "materialId": "m-column"
+        }
+      ],
+      "elementId": 310037,
+      "propertyRef": "blk-col-lvl-2-0-0"
+    },
+    {
+      "id": "blk-col-lvl-2-0-20",
+      "name": "Concrete column",
+      "categoryId": "OST_StructuralColumns",
+      "levelId": "lvl-2",
+      "familyTypeId": "ft-column",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        20,
+        17.5,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-column",
+          "materialId": "m-column"
+        }
+      ],
+      "elementId": 310038,
+      "propertyRef": "blk-col-lvl-2-0-20"
+    },
+    {
+      "id": "blk-col-lvl-2-0-40",
+      "name": "Concrete column",
+      "categoryId": "OST_StructuralColumns",
+      "levelId": "lvl-2",
+      "familyTypeId": "ft-column",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        40,
+        17.5,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-column",
+          "materialId": "m-column"
+        }
+      ],
+      "elementId": 310039,
+      "propertyRef": "blk-col-lvl-2-0-40"
+    },
+    {
+      "id": "blk-col-lvl-2-20-0",
+      "name": "Concrete column",
+      "categoryId": "OST_StructuralColumns",
+      "levelId": "lvl-2",
+      "familyTypeId": "ft-column",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        20,
+        0,
+        17.5,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-column",
+          "materialId": "m-column"
+        }
+      ],
+      "elementId": 310040,
+      "propertyRef": "blk-col-lvl-2-20-0"
+    },
+    {
+      "id": "blk-col-lvl-2-20-20",
+      "name": "Concrete column",
+      "categoryId": "OST_StructuralColumns",
+      "levelId": "lvl-2",
+      "familyTypeId": "ft-column",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        20,
+        20,
+        17.5,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-column",
+          "materialId": "m-column"
+        }
+      ],
+      "elementId": 310041,
+      "propertyRef": "blk-col-lvl-2-20-20"
+    },
+    {
+      "id": "blk-col-lvl-2-20-40",
+      "name": "Concrete column",
+      "categoryId": "OST_StructuralColumns",
+      "levelId": "lvl-2",
+      "familyTypeId": "ft-column",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        20,
+        40,
+        17.5,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-column",
+          "materialId": "m-column"
+        }
+      ],
+      "elementId": 310042,
+      "propertyRef": "blk-col-lvl-2-20-40"
+    },
+    {
+      "id": "blk-col-lvl-2-40-0",
+      "name": "Concrete column",
+      "categoryId": "OST_StructuralColumns",
+      "levelId": "lvl-2",
+      "familyTypeId": "ft-column",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        40,
+        0,
+        17.5,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-column",
+          "materialId": "m-column"
+        }
+      ],
+      "elementId": 310043,
+      "propertyRef": "blk-col-lvl-2-40-0"
+    },
+    {
+      "id": "blk-col-lvl-2-40-20",
+      "name": "Concrete column",
+      "categoryId": "OST_StructuralColumns",
+      "levelId": "lvl-2",
+      "familyTypeId": "ft-column",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        40,
+        20,
+        17.5,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-column",
+          "materialId": "m-column"
+        }
+      ],
+      "elementId": 310044,
+      "propertyRef": "blk-col-lvl-2-40-20"
+    },
+    {
+      "id": "blk-col-lvl-2-40-40",
+      "name": "Concrete column",
+      "categoryId": "OST_StructuralColumns",
+      "levelId": "lvl-2",
+      "familyTypeId": "ft-column",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        40,
+        40,
+        17.5,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-column",
+          "materialId": "m-column"
+        }
+      ],
+      "elementId": 310045,
+      "propertyRef": "blk-col-lvl-2-40-40"
+    },
+    {
+      "id": "blk-col-lvl-2-60-0",
+      "name": "Concrete column",
+      "categoryId": "OST_StructuralColumns",
+      "levelId": "lvl-2",
+      "familyTypeId": "ft-column",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        60,
+        0,
+        17.5,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-column",
+          "materialId": "m-column"
+        }
+      ],
+      "elementId": 310046,
+      "propertyRef": "blk-col-lvl-2-60-0"
+    },
+    {
+      "id": "blk-col-lvl-2-60-20",
+      "name": "Concrete column",
+      "categoryId": "OST_StructuralColumns",
+      "levelId": "lvl-2",
+      "familyTypeId": "ft-column",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        60,
+        20,
+        17.5,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-column",
+          "materialId": "m-column"
+        }
+      ],
+      "elementId": 310047,
+      "propertyRef": "blk-col-lvl-2-60-20"
+    },
+    {
+      "id": "blk-col-lvl-2-60-40",
+      "name": "Concrete column",
+      "categoryId": "OST_StructuralColumns",
+      "levelId": "lvl-2",
+      "familyTypeId": "ft-column",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        60,
+        40,
+        17.5,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-column",
+          "materialId": "m-column"
+        }
+      ],
+      "elementId": 310048,
+      "propertyRef": "blk-col-lvl-2-60-40"
+    },
+    {
+      "id": "blk-cw-lvl-2-S1",
+      "name": "Curtain panel S1",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-2",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        5,
+        -2.5,
+        18,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310049,
+      "propertyRef": "blk-cw-lvl-2-S1"
+    },
+    {
+      "id": "blk-cw-lvl-2-S2",
+      "name": "Curtain panel S2",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-2",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        15,
+        -2.5,
+        18,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310050,
+      "propertyRef": "blk-cw-lvl-2-S2"
+    },
+    {
+      "id": "blk-cw-lvl-2-S3",
+      "name": "Curtain panel S3",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-2",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        25,
+        -2.5,
+        18,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310051,
+      "propertyRef": "blk-cw-lvl-2-S3"
+    },
+    {
+      "id": "blk-cw-lvl-2-S4",
+      "name": "Curtain panel S4",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-2",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        35,
+        -2.5,
+        18,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310052,
+      "propertyRef": "blk-cw-lvl-2-S4"
+    },
+    {
+      "id": "blk-cw-lvl-2-S5",
+      "name": "Curtain panel S5",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-2",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        45,
+        -2.5,
+        18,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310053,
+      "propertyRef": "blk-cw-lvl-2-S5"
+    },
+    {
+      "id": "blk-cw-lvl-2-S6",
+      "name": "Curtain panel S6",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-2",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        55,
+        -2.5,
+        18,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310054,
+      "propertyRef": "blk-cw-lvl-2-S6"
+    },
+    {
+      "id": "blk-cw-lvl-2-N1",
+      "name": "Curtain panel N1",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-2",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        -1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        5,
+        42.5,
+        18,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310055,
+      "propertyRef": "blk-cw-lvl-2-N1"
+    },
+    {
+      "id": "blk-cw-lvl-2-N2",
+      "name": "Curtain panel N2",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-2",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        -1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        15,
+        42.5,
+        18,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310056,
+      "propertyRef": "blk-cw-lvl-2-N2"
+    },
+    {
+      "id": "blk-cw-lvl-2-N3",
+      "name": "Curtain panel N3",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-2",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        -1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        25,
+        42.5,
+        18,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310057,
+      "propertyRef": "blk-cw-lvl-2-N3"
+    },
+    {
+      "id": "blk-cw-lvl-2-N4",
+      "name": "Curtain panel N4",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-2",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        -1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        35,
+        42.5,
+        18,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310058,
+      "propertyRef": "blk-cw-lvl-2-N4"
+    },
+    {
+      "id": "blk-cw-lvl-2-N5",
+      "name": "Curtain panel N5",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-2",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        -1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        45,
+        42.5,
+        18,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310059,
+      "propertyRef": "blk-cw-lvl-2-N5"
+    },
+    {
+      "id": "blk-cw-lvl-2-N6",
+      "name": "Curtain panel N6",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-2",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        -1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        55,
+        42.5,
+        18,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310060,
+      "propertyRef": "blk-cw-lvl-2-N6"
+    },
+    {
+      "id": "blk-cw-lvl-2-E1",
+      "name": "Curtain panel E1",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-2",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        0,
+        1,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        62.5,
+        5,
+        18,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310061,
+      "propertyRef": "blk-cw-lvl-2-E1"
+    },
+    {
+      "id": "blk-cw-lvl-2-E2",
+      "name": "Curtain panel E2",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-2",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        0,
+        1,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        62.5,
+        15,
+        18,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310062,
+      "propertyRef": "blk-cw-lvl-2-E2"
+    },
+    {
+      "id": "blk-cw-lvl-2-E3",
+      "name": "Curtain panel E3",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-2",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        0,
+        1,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        62.5,
+        25,
+        18,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310063,
+      "propertyRef": "blk-cw-lvl-2-E3"
+    },
+    {
+      "id": "blk-cw-lvl-2-E4",
+      "name": "Curtain panel E4",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-2",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        0,
+        1,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        62.5,
+        35,
+        18,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310064,
+      "propertyRef": "blk-cw-lvl-2-E4"
+    },
+    {
+      "id": "blk-cw-lvl-2-W1",
+      "name": "Curtain panel W1",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-2",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        0,
+        -1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -2.5,
+        5,
+        18,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310065,
+      "propertyRef": "blk-cw-lvl-2-W1"
+    },
+    {
+      "id": "blk-cw-lvl-2-W2",
+      "name": "Curtain panel W2",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-2",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        0,
+        -1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -2.5,
+        15,
+        18,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310066,
+      "propertyRef": "blk-cw-lvl-2-W2"
+    },
+    {
+      "id": "blk-cw-lvl-2-W3",
+      "name": "Curtain panel W3",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-2",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        0,
+        -1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -2.5,
+        25,
+        18,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310067,
+      "propertyRef": "blk-cw-lvl-2-W3"
+    },
+    {
+      "id": "blk-cw-lvl-2-W4",
+      "name": "Curtain panel W4",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-2",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        0,
+        -1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -2.5,
+        35,
+        18,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310068,
+      "propertyRef": "blk-cw-lvl-2-W4"
+    },
+    {
+      "id": "blk-col-lvl-3-0-0",
+      "name": "Concrete column",
+      "categoryId": "OST_StructuralColumns",
+      "levelId": "lvl-3",
+      "familyTypeId": "ft-column",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        29.5,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-column",
+          "materialId": "m-column"
+        }
+      ],
+      "elementId": 310069,
+      "propertyRef": "blk-col-lvl-3-0-0"
+    },
+    {
+      "id": "blk-col-lvl-3-0-20",
+      "name": "Concrete column",
+      "categoryId": "OST_StructuralColumns",
+      "levelId": "lvl-3",
+      "familyTypeId": "ft-column",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        20,
+        29.5,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-column",
+          "materialId": "m-column"
+        }
+      ],
+      "elementId": 310070,
+      "propertyRef": "blk-col-lvl-3-0-20"
+    },
+    {
+      "id": "blk-col-lvl-3-0-40",
+      "name": "Concrete column",
+      "categoryId": "OST_StructuralColumns",
+      "levelId": "lvl-3",
+      "familyTypeId": "ft-column",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        40,
+        29.5,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-column",
+          "materialId": "m-column"
+        }
+      ],
+      "elementId": 310071,
+      "propertyRef": "blk-col-lvl-3-0-40"
+    },
+    {
+      "id": "blk-col-lvl-3-20-0",
+      "name": "Concrete column",
+      "categoryId": "OST_StructuralColumns",
+      "levelId": "lvl-3",
+      "familyTypeId": "ft-column",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        20,
+        0,
+        29.5,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-column",
+          "materialId": "m-column"
+        }
+      ],
+      "elementId": 310072,
+      "propertyRef": "blk-col-lvl-3-20-0"
+    },
+    {
+      "id": "blk-col-lvl-3-20-20",
+      "name": "Concrete column",
+      "categoryId": "OST_StructuralColumns",
+      "levelId": "lvl-3",
+      "familyTypeId": "ft-column",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        20,
+        20,
+        29.5,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-column",
+          "materialId": "m-column"
+        }
+      ],
+      "elementId": 310073,
+      "propertyRef": "blk-col-lvl-3-20-20"
+    },
+    {
+      "id": "blk-col-lvl-3-20-40",
+      "name": "Concrete column",
+      "categoryId": "OST_StructuralColumns",
+      "levelId": "lvl-3",
+      "familyTypeId": "ft-column",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        20,
+        40,
+        29.5,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-column",
+          "materialId": "m-column"
+        }
+      ],
+      "elementId": 310074,
+      "propertyRef": "blk-col-lvl-3-20-40"
+    },
+    {
+      "id": "blk-col-lvl-3-40-0",
+      "name": "Concrete column",
+      "categoryId": "OST_StructuralColumns",
+      "levelId": "lvl-3",
+      "familyTypeId": "ft-column",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        40,
+        0,
+        29.5,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-column",
+          "materialId": "m-column"
+        }
+      ],
+      "elementId": 310075,
+      "propertyRef": "blk-col-lvl-3-40-0"
+    },
+    {
+      "id": "blk-col-lvl-3-40-20",
+      "name": "Concrete column",
+      "categoryId": "OST_StructuralColumns",
+      "levelId": "lvl-3",
+      "familyTypeId": "ft-column",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        40,
+        20,
+        29.5,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-column",
+          "materialId": "m-column"
+        }
+      ],
+      "elementId": 310076,
+      "propertyRef": "blk-col-lvl-3-40-20"
+    },
+    {
+      "id": "blk-col-lvl-3-40-40",
+      "name": "Concrete column",
+      "categoryId": "OST_StructuralColumns",
+      "levelId": "lvl-3",
+      "familyTypeId": "ft-column",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        40,
+        40,
+        29.5,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-column",
+          "materialId": "m-column"
+        }
+      ],
+      "elementId": 310077,
+      "propertyRef": "blk-col-lvl-3-40-40"
+    },
+    {
+      "id": "blk-col-lvl-3-60-0",
+      "name": "Concrete column",
+      "categoryId": "OST_StructuralColumns",
+      "levelId": "lvl-3",
+      "familyTypeId": "ft-column",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        60,
+        0,
+        29.5,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-column",
+          "materialId": "m-column"
+        }
+      ],
+      "elementId": 310078,
+      "propertyRef": "blk-col-lvl-3-60-0"
+    },
+    {
+      "id": "blk-col-lvl-3-60-20",
+      "name": "Concrete column",
+      "categoryId": "OST_StructuralColumns",
+      "levelId": "lvl-3",
+      "familyTypeId": "ft-column",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        60,
+        20,
+        29.5,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-column",
+          "materialId": "m-column"
+        }
+      ],
+      "elementId": 310079,
+      "propertyRef": "blk-col-lvl-3-60-20"
+    },
+    {
+      "id": "blk-col-lvl-3-60-40",
+      "name": "Concrete column",
+      "categoryId": "OST_StructuralColumns",
+      "levelId": "lvl-3",
+      "familyTypeId": "ft-column",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        60,
+        40,
+        29.5,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-column",
+          "materialId": "m-column"
+        }
+      ],
+      "elementId": 310080,
+      "propertyRef": "blk-col-lvl-3-60-40"
+    },
+    {
+      "id": "blk-cw-lvl-3-S1",
+      "name": "Curtain panel S1",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-3",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        5,
+        -2.5,
+        30,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310081,
+      "propertyRef": "blk-cw-lvl-3-S1"
+    },
+    {
+      "id": "blk-cw-lvl-3-S2",
+      "name": "Curtain panel S2",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-3",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        15,
+        -2.5,
+        30,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310082,
+      "propertyRef": "blk-cw-lvl-3-S2"
+    },
+    {
+      "id": "blk-cw-lvl-3-S3",
+      "name": "Curtain panel S3",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-3",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        25,
+        -2.5,
+        30,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310083,
+      "propertyRef": "blk-cw-lvl-3-S3"
+    },
+    {
+      "id": "blk-cw-lvl-3-S4",
+      "name": "Curtain panel S4",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-3",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        35,
+        -2.5,
+        30,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310084,
+      "propertyRef": "blk-cw-lvl-3-S4"
+    },
+    {
+      "id": "blk-cw-lvl-3-S5",
+      "name": "Curtain panel S5",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-3",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        45,
+        -2.5,
+        30,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310085,
+      "propertyRef": "blk-cw-lvl-3-S5"
+    },
+    {
+      "id": "blk-cw-lvl-3-S6",
+      "name": "Curtain panel S6",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-3",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        55,
+        -2.5,
+        30,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310086,
+      "propertyRef": "blk-cw-lvl-3-S6"
+    },
+    {
+      "id": "blk-cw-lvl-3-N1",
+      "name": "Curtain panel N1",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-3",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        -1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        5,
+        42.5,
+        30,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310087,
+      "propertyRef": "blk-cw-lvl-3-N1"
+    },
+    {
+      "id": "blk-cw-lvl-3-N2",
+      "name": "Curtain panel N2",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-3",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        -1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        15,
+        42.5,
+        30,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310088,
+      "propertyRef": "blk-cw-lvl-3-N2"
+    },
+    {
+      "id": "blk-cw-lvl-3-N3",
+      "name": "Curtain panel N3",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-3",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        -1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        25,
+        42.5,
+        30,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310089,
+      "propertyRef": "blk-cw-lvl-3-N3"
+    },
+    {
+      "id": "blk-cw-lvl-3-N4",
+      "name": "Curtain panel N4",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-3",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        -1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        35,
+        42.5,
+        30,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310090,
+      "propertyRef": "blk-cw-lvl-3-N4"
+    },
+    {
+      "id": "blk-cw-lvl-3-N5",
+      "name": "Curtain panel N5",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-3",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        -1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        45,
+        42.5,
+        30,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310091,
+      "propertyRef": "blk-cw-lvl-3-N5"
+    },
+    {
+      "id": "blk-cw-lvl-3-N6",
+      "name": "Curtain panel N6",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-3",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        -1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        55,
+        42.5,
+        30,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310092,
+      "propertyRef": "blk-cw-lvl-3-N6"
+    },
+    {
+      "id": "blk-cw-lvl-3-E1",
+      "name": "Curtain panel E1",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-3",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        0,
+        1,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        62.5,
+        5,
+        30,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310093,
+      "propertyRef": "blk-cw-lvl-3-E1"
+    },
+    {
+      "id": "blk-cw-lvl-3-E2",
+      "name": "Curtain panel E2",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-3",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        0,
+        1,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        62.5,
+        15,
+        30,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310094,
+      "propertyRef": "blk-cw-lvl-3-E2"
+    },
+    {
+      "id": "blk-cw-lvl-3-E3",
+      "name": "Curtain panel E3",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-3",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        0,
+        1,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        62.5,
+        25,
+        30,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310095,
+      "propertyRef": "blk-cw-lvl-3-E3"
+    },
+    {
+      "id": "blk-cw-lvl-3-E4",
+      "name": "Curtain panel E4",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-3",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        0,
+        1,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        62.5,
+        35,
+        30,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310096,
+      "propertyRef": "blk-cw-lvl-3-E4"
+    },
+    {
+      "id": "blk-cw-lvl-3-W1",
+      "name": "Curtain panel W1",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-3",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        0,
+        -1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -2.5,
+        5,
+        30,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310097,
+      "propertyRef": "blk-cw-lvl-3-W1"
+    },
+    {
+      "id": "blk-cw-lvl-3-W2",
+      "name": "Curtain panel W2",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-3",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        0,
+        -1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -2.5,
+        15,
+        30,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310098,
+      "propertyRef": "blk-cw-lvl-3-W2"
+    },
+    {
+      "id": "blk-cw-lvl-3-W3",
+      "name": "Curtain panel W3",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-3",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        0,
+        -1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -2.5,
+        25,
+        30,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310099,
+      "propertyRef": "blk-cw-lvl-3-W3"
+    },
+    {
+      "id": "blk-cw-lvl-3-W4",
+      "name": "Curtain panel W4",
+      "categoryId": "OST_CurtainWallPanels",
+      "levelId": "lvl-3",
+      "familyTypeId": "ft-curtain",
+      "matrix": [
+        0,
+        -1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -2.5,
+        35,
+        30,
+        1
+      ],
+      "parts": [
+        {
+          "geometryId": "g-pane",
+          "materialId": "m-glass"
+        },
+        {
+          "geometryId": "g-sill",
+          "materialId": "m-aluminum"
+        }
+      ],
+      "elementId": 310100,
+      "propertyRef": "blk-cw-lvl-3-W4"
+    }
+  ],
+  "categories": [
+    {
+      "id": "OST_Floors",
+      "name": "Floors",
+      "nameRu": "Перекрытия"
+    },
+    {
+      "id": "OST_Walls",
+      "name": "Walls",
+      "nameRu": "Стены"
+    },
+    {
+      "id": "OST_StructuralColumns",
+      "name": "Structural Columns",
+      "nameRu": "Несущие колонны"
+    },
+    {
+      "id": "OST_CurtainWallPanels",
+      "name": "Curtain Panels",
+      "nameRu": "Панели витража"
+    }
+  ],
+  "levels": [
+    {
+      "id": "lvl-1",
+      "name": "Level 1",
+      "elevation": 0
+    },
+    {
+      "id": "lvl-2",
+      "name": "Level 2",
+      "elevation": 12
+    },
+    {
+      "id": "lvl-3",
+      "name": "Level 3",
+      "elevation": 24
+    },
+    {
+      "id": "lvl-roof",
+      "name": "Roof",
+      "elevation": 36
+    }
+  ],
+  "familyTypes": [
+    {
+      "id": "ft-slab",
+      "familyName": "Floor",
+      "typeName": "Generic 12\"",
+      "categoryId": "OST_Floors"
+    },
+    {
+      "id": "ft-core",
+      "familyName": "Basic Wall",
+      "typeName": "Core Shaft 12\"",
+      "categoryId": "OST_Walls"
+    },
+    {
+      "id": "ft-column",
+      "familyName": "Concrete-Square-Column",
+      "typeName": "18 x 18",
+      "categoryId": "OST_StructuralColumns"
+    },
+    {
+      "id": "ft-curtain",
+      "familyName": "System Panel",
+      "typeName": "Glazed 10'",
+      "categoryId": "OST_CurtainWallPanels"
+    }
+  ],
+  "propertiesUri": "sample-block.properties.json"
+}
